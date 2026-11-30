@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kturtle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2026-09-28 17:14+0200\n"
+"PO-Revision-Date: 2026-11-29 11:52+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -235,7 +235,7 @@ msgstr "Файлът не може да бъде записан."
 #: editor.cpp:249
 #, kde-format
 msgid "Save As"
-msgstr "Запис като"
+msgstr "Запазване като"
 
 #: editor.cpp:263
 #, kde-format
@@ -1665,22 +1665,22 @@ msgstr "Още примери…"
 #: mainwindow.cpp:202
 #, kde-format
 msgid "Save the current file to disk"
-msgstr "Запис на текущия файл върху диска"
+msgstr "Запазване на текущия файл върху диска"
 
 #: mainwindow.cpp:203
 #, kde-format
 msgid "Save File: Save the current file to disk"
-msgstr "Запис на файл: Запис на текущия файл върху диска"
+msgstr "Запазване на файл: Запазване на текущия файл върху диска"
 
 #: mainwindow.cpp:207
 #, kde-format
 msgid "Save the current file under a different name"
-msgstr "Запис на текущия файл с друго име"
+msgstr "Запазване на текущия файл с друго име"
 
 #: mainwindow.cpp:208
 #, kde-format
 msgid "Save File As: Save the current file under a different name"
-msgstr "Запис на файл като: Запис на текущия файл с друго име"
+msgstr "Запазване на файл като: Запазване на текущия файл с друго име"
 
 #: mainwindow.cpp:211
 #, kde-format
@@ -2293,7 +2293,7 @@ msgstr "неозаглавено"
 #: mainwindow.cpp:1048
 #, kde-format
 msgid "Save as Picture"
-msgstr "Запис като изображение"
+msgstr "Запазване като изображение"
 
 #: mainwindow.cpp:1048
 #, kde-format
@@ -2315,7 +2315,7 @@ msgstr "Мащабируемо векторно изображение"
 #, kde-format
 msgctxt "@title:window"
 msgid "Save code as HTML"
-msgstr "Запис на кода като HTML"
+msgstr "Запазване на кода като HTML"
 
 #: mainwindow.cpp:1080
 #, kde-format
