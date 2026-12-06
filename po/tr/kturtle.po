@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:10+0000\n"
-"PO-Revision-Date: 2026-09-30 10:15+0300\n"
+"PO-Revision-Date: 2026-12-05 21:49+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -365,7 +365,7 @@ msgstr "sayı"
 #: inspector.cpp:173
 #, kde-format
 msgid "string"
-msgstr "dizi"
+msgstr "dizge"
 
 #: inspector.cpp:205
 #, kde-format
@@ -402,12 +402,12 @@ msgstr[1] ""
 #: interpreter/executer.cpp:452
 #, kde-format
 msgid "The %1 command only accepts a string as its parameter."
-msgstr "%1 komutu parametre olarak yalnızca dizi kabul eder."
+msgstr "%1 komutu parametre olarak yalnızca dizge kabul eder."
 
 #: interpreter/executer.cpp:454
 #, kde-format
 msgid "The %1 command only accepts strings as its parameters."
-msgstr "%1 komutu parametre olarak yalnızca dizileri kabul eder."
+msgstr "%1 komutu parametre olarak yalnızca dizgeleri kabul eder."
 
 #: interpreter/executer.cpp:459
 #, kde-format
@@ -507,7 +507,7 @@ msgstr "“<=” işlemi iki değişken olmadan yapılamaz"
 #: interpreter/executer.cpp:894
 #, kde-format
 msgid "You need two numbers or string to do an addition"
-msgstr "Toplama işlemi için iki sayıya veya diziye gereksiniminiz var"
+msgstr "Toplama işlemi için iki sayıya veya dizgeye gereksiniminiz var"
 
 #: interpreter/executer.cpp:907
 #, kde-format
@@ -1627,7 +1627,7 @@ msgid ""
 "Translates turtle code to embeddable C++ example strings (for developers "
 "only)"
 msgstr ""
-"K Tosbağa kodunu gömülü C++ örnek dizilerine dönüştürür (yalnızca "
+"K Tosbağa kodunu gömülü C++ örnek dizgelerine dönüştürür (yalnızca "
 "geliştiriciler için)"
 
 #: mainwindow.cpp:66
@@ -2225,7 +2225,7 @@ msgstr "<yorum>"
 #: mainwindow.cpp:797
 #, kde-format
 msgid "<string>"
-msgstr "<dizi>"
+msgstr "<dizge>"
 
 #: mainwindow.cpp:808
 #, kde-format
