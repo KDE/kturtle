@@ -67,7 +67,6 @@ target_link_libraries(kturtle
     Qt6::Core
     Qt6::DBus
     Qt6::Gui
-    Qt6::Xml
     Qt6::Svg
     Qt6::SvgWidgets
     Qt6::PrintSupport
