@@ -48,6 +48,10 @@
   <name xml:lang="sa">केकच्छपः</name>
   <name xml:lang="sk">KTurtle</name>
   <name xml:lang="sl">KTurtle</name>
+  <name xml:lang="sr">К‑корњача</name>
+  <name xml:lang="sr-Latn">K‑kornjača</name>
+  <name xml:lang="sr-ijekavian">К‑корњача</name>
+  <name xml:lang="sr-ijekavianlatin">K‑kornjača</name>
   <name xml:lang="sv">Kturtle</name>
   <name xml:lang="tr">K Tosbağa</name>
   <name xml:lang="uk">KTurtle</name>
@@ -91,6 +95,10 @@
   <summary xml:lang="sa">शैक्षिक प्रोग्रामिंग वातावरण</summary>
   <summary xml:lang="sk">Výukové programovacie prostredie</summary>
   <summary xml:lang="sl">Okolje za učenje programiranja</summary>
+  <summary xml:lang="sr">Образовно програмерско окружење</summary>
+  <summary xml:lang="sr-Latn">Obrazovno programersko okruženje</summary>
+  <summary xml:lang="sr-ijekavian">Образовно програмерско окружење</summary>
+  <summary xml:lang="sr-ijekavianlatin">Obrazovno programersko okruženje</summary>
   <summary xml:lang="sv">Programmeringsmiljö för utbildning</summary>
   <summary xml:lang="tr">Eğitimsel Programlama Ortamı</summary>
   <summary xml:lang="ug">مائارىپ پىروگراممىلىرىنى تۈزۈش مۇھىتى</summary>
@@ -133,6 +141,10 @@
     <p xml:lang="sa">KTurtle इति कार्यक्रमं कथं करणीयम् इति ज्ञातुं शैक्षिकं प्रोग्रामिंग् वातावरणम् अस्ति । एतत् स्वस्य उपयोक्तृ-अन्तरफलकात् सर्वाणि प्रोग्रामिंग्-उपकरणं प्रदाति । प्रयुक्ता प्रोग्रामिंग् भाषा TurtleScript अस्ति, या शिथिलतया Logo इत्यस्य आधारेण भवति । सर्वे आदेशाः सन्देशाः च उपयोक्तुः भाषायां अनुवादिताः भवन्ति । KTurtle इत्यत्र सहजज्ञानयुक्तं वाक्यविन्यासप्रकाशनं, सरलदोषसन्देशाः, रेखाचित्रं कर्तुं एकीकृतकैनवासः, एकीकृतसहायता, मन्दगतिः, चरणनिष्पादनं च भवति</p>
     <p xml:lang="sk">KTurtle je výukové programovacie prostredie na výuku základov programovania. Poskytuje programovacie nástroje zo svojho používateľského prostredia. Použitý programovací jazyk je TurtleScript, ktorý je voľne založený na jazyku Logo. Všetky príkazy a správy sú preložené do jazyka používateľa. KTurtle obsahuje intuitívne zvýrazňovanie syntaxe, jednoduché chybové správy, integrované plátno na kreslenie, integrovaného pomocníka, spomalený záznam a vykonávanie krokov.</p>
     <p xml:lang="sl">KTurtle je izobraževalno programsko okolje za učenje programiranja. Vsa programska orodja so na voljo iz njegovega uporabniškega vmesnika. Uporabljen programski jezik je TurtleScript, ki ohlapno temelji na jeziku Logo. Vsi ukazi in sporočila so prevedeni v jezik uporabnika. KTurtle ponuja intuitivno poudarjanje skladnje, preprosta sporočila o napakah, vgrajeno platno za risanje, pomoč, upočasnitev dogajanja in izvajanje po korakih.</p>
+    <p xml:lang="sr">К‑корњача је образовно програмерско окружење за учење програмирања. Све програмерске алатке пружа кроз своје корисничко сучеље. Користи се програмски језик TurtleScript, који је донекле заснован на језику лого. Све наредбе и поруке преведене су на језик корисника. Међу могућностима К‑корњаче су интуитивно истицање синтаксе, једноставне поруке о грешкама, уклопљено платно за цртање, уклопљена помоћ, као и успорено извршавање и извршавање корак по корак.</p>
+    <p xml:lang="sr-Latn">K‑kornjača je obrazovno programersko okruženje za učenje programiranja. Sve programerske alatke pruža kroz svoje korisničko sučelje. Koristi se programski jezik TurtleScript, koji je donekle zasnovan na jeziku Logo. Sve naredbe i poruke prevedene su na jezik korisnika. Među mogućnostima K‑kornjače su intuitivno isticanje sintakse, jednostavne poruke o greškama, uklopljeno platno za crtanje, uklopljena pomoć, kao i usporeno izvršavanje i izvršavanje korak po korak.</p>
+    <p xml:lang="sr-ijekavian">К‑корњача је образовно програмерско окружење за учење програмирања. Све програмерске алатке пружа кроз своје корисничко сучеље. Користи се програмски језик TurtleScript, који је донекле заснован на језику лого. Све наредбе и поруке преведене су на језик корисника. Међу могућностима К‑корњаче су интуитивно истицање синтаксе, једноставне поруке о грешкама, уклопљено платно за цртање, уклопљена помоћ, као и успорено извршавање и извршавање корак по корак.</p>
+    <p xml:lang="sr-ijekavianlatin">K‑kornjača je obrazovno programersko okruženje za učenje programiranja. Sve programerske alatke pruža kroz svoje korisničko sučelje. Koristi se programski jezik TurtleScript, koji je donekle zasnovan na jeziku Logo. Sve naredbe i poruke prevedene su na jezik korisnika. Među mogućnostima K‑kornjače su intuitivno isticanje sintakse, jednostavne poruke o greškama, uklopljeno platno za crtanje, uklopljena pomoć, kao i usporeno izvršavanje i izvršavanje korak po korak.</p>
     <p xml:lang="sv">Kturtle är en utbildningsprogrammeringsmiljö för att lära sig hur man programmerar. Alla programmeringsverktyg är tillgängliga från användargränssnittet. Programspråket som används är Kturtles eget, vilket är löst baserat på Logo. Alla kommandon och meddelanden är översatta till användarens språk. Kturtle innehåller en intuitiv syntaxfärgläggning, enkla felmeddelanden, integrerad duk för att rita på, integrerad hjälp, och långsam eller stegvis körning.</p>
     <p xml:lang="tr">K Tosbağa, programlamanın nasıl öğrenileceğini anlatmak için bir programlama eğitimi ortamıdır. Tüm programlama araçlarını, kendi kullanıcı arayüzünden sağlar. Kullanılan programlama dili, kabaca Logo temelli, TurtleScript’tir. Tüm komutlar ve iletiler kullanıcının diline çevrilmiştir. K Tosbağa, sezgisel söz dizimi vurgulama, basit hata iletileri, çizimleri yapmak için tümleşik tuval, tümleşik bir yardım, yavaş hareket etme ve adım yürütme özelliklerine sahiptir.</p>
     <p xml:lang="uk">KTurtle — середовище навчання програмуванню. У інтерфейсі програми передбачено усі засоби для програмування. Мовою програмування є TurtleScript, мова, заснована на мові програмування Logo. Усі команди та повідомлення компілятора можна перекласти мовою користувача. У KTurtle передбачено інтуїтивно зрозуміле підсвічування синтаксичних конструкцій, прості для розуміння повідомлення про помилки, інтегроване полотно для малювання, уповільнене та покрокове виконання програм.</p>
@@ -179,6 +191,10 @@
       <caption xml:lang="sa">KTurtle इत्यस्मिन् प्रोग्रामिंग्</caption>
       <caption xml:lang="sk">Programovanie v KTurtle</caption>
       <caption xml:lang="sl">Programiranje s KTurtle</caption>
+      <caption xml:lang="sr">Програмирање у К‑корњачи</caption>
+      <caption xml:lang="sr-Latn">Programiranje u K‑kornjači</caption>
+      <caption xml:lang="sr-ijekavian">Програмирање у К‑корњачи</caption>
+      <caption xml:lang="sr-ijekavianlatin">Programiranje u K‑kornjači</caption>
       <caption xml:lang="sv">Programmera i Kturtle</caption>
       <caption xml:lang="tr">K Tosbağa’da Programlama</caption>
       <caption xml:lang="uk">Програмування у KTurtle</caption>
