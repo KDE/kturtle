@@ -59,6 +59,4 @@ int InterpreterAdaptor::state()
     return parent()->state();
 }
 
-#include "interpreteradaptor.moc"
-
 #include "moc_interpreteradaptor.cpp"
