@@ -1,0 +1,2333 @@
+# Translation of kturtle.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2004, 2005, 2007, 2011, 2020.
+# Bojan Bozovic <bole89@infosky.net>, 2004, 2005.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: kturtle\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 00:10+0000\n"
+"PO-Revision-Date: 2026-12-24 22:05+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.11.4\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Часлав Илић,Немања Хиршл"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "caslav.ilic@gmx.net,nemhirsl@gmail.com"
+
+#: canvas.cpp:301
+#, kde-format
+msgid "bold"
+msgstr "подебљано"
+
+#: canvas.cpp:302
+#, kde-format
+msgid "italic"
+msgstr "курзив"
+
+#: canvas.cpp:303
+#, kde-format
+msgid "underline"
+msgstr "подвучено"
+
+#: canvas.cpp:304
+#, kde-format
+msgid "overline"
+msgstr "надвучено"
+
+#: canvas.cpp:305
+#, kde-format
+msgid "strikeout"
+msgstr "прецртано"
+
+#: color.cpp:42
+#, kde-format
+msgid "%1 is not a valid color."
+msgstr "%1 није исправна боја."
+
+#: color.cpp:49
+#, kde-format
+msgid "white"
+msgstr "бијела"
+
+#: color.cpp:51
+#, kde-format
+msgid "black"
+msgstr "црна"
+
+#: color.cpp:53
+#, kde-format
+msgid "grey"
+msgstr "сива"
+
+#: color.cpp:55
+#, kde-format
+msgid "gray"
+msgstr "сива"
+
+#: color.cpp:57
+#, kde-format
+msgid "red"
+msgstr "црвена"
+
+#: color.cpp:59
+#, kde-format
+msgid "brown"
+msgstr "смеђа"
+
+#: color.cpp:61
+#, kde-format
+msgid "orange"
+msgstr "наранџаста"
+
+#: color.cpp:63
+#, kde-format
+msgid "yellow"
+msgstr "жута"
+
+#: color.cpp:65
+#, kde-format
+msgid "gold"
+msgstr "златна"
+
+#: color.cpp:67
+#, kde-format
+msgid "green"
+msgstr "зелена"
+
+#: color.cpp:69
+#, kde-format
+msgid "blue"
+msgstr "плава"
+
+#: color.cpp:71
+#, kde-format
+msgid "purple"
+msgstr "љубичаста"
+
+#: color.cpp:73
+#, kde-format
+msgid "pink"
+msgstr "розе"
+
+#: colorpicker.cpp:28
+#, kde-format
+msgctxt "@title:window"
+msgid "Color Picker"
+msgstr "Бирач боја"
+
+#: colorpicker.cpp:47
+#, kde-format
+msgid "Amount red:"
+msgstr "Количина црвене:"
+
+#: colorpicker.cpp:60
+#, kde-format
+msgid "Amount green:"
+msgstr "Количина зелене:"
+
+#: colorpicker.cpp:73
+#, kde-format
+msgid "Amount blue:"
+msgstr "Количина плаве:"
+
+#: colorpicker.cpp:103 directiondialog.cpp:280
+#, kde-format
+msgid "&Copy to clipboard"
+msgstr "&Копирај у клипборд"
+
+#: colorpicker.cpp:108 directiondialog.cpp:284
+#, kde-format
+msgid "&Paste to editor"
+msgstr "&Налијепи у уређивач"
+
+#: console.cpp:32 console.cpp:59
+#, kde-format
+msgid "Write a command here and press enter..."
+msgstr "Овдје упишите наредбу и притисните Enter..."
+
+#: console.cpp:33
+#, kde-format
+msgid ""
+"Console: quickly run single commands -- write a command here and press enter."
+msgstr ""
+"Конзола: брзо извршавање појединачних наредби — овдје упишите наредбу и "
+"притисните Enter."
+
+#: console.cpp:35
+#, kde-format
+msgid "Console:"
+msgstr "Конзола:"
+
+#: console.cpp:78
+#, kde-format
+msgid "<p style='white-space:pre'><b>ERROR:</b> %1</p>"
+msgstr "<p style='white-space:pre'><b>ГРЕШКА:</b> %1</p>"
+
+#: directiondialog.cpp:192
+#, kde-format
+msgctxt "@title:window"
+msgid "Direction Chooser"
+msgstr "Бирач смјера"
+
+#: directiondialog.cpp:223
+#, kde-format
+msgid "Command &type:"
+msgstr "&Врста наредбе:"
+
+#: directiondialog.cpp:238
+#, kde-format
+msgid "&Previous direction:"
+msgstr "&Претходни смјер:"
+
+#: directiondialog.cpp:255
+#, kde-format
+msgid "&New direction:"
+msgstr "Нови с&мјер:"
+
+#: editor.cpp:138
+#, kde-format
+msgid "Open"
+msgstr "Отварање"
+
+#: editor.cpp:140 editor.cpp:251
+#, kde-format
+msgid "Turtle code files"
+msgstr "фајлови са кôдом за корњачу"
+
+#: editor.cpp:140 editor.cpp:251 mainwindow.cpp:1048 mainwindow.cpp:1067
+#: mainwindow.cpp:1080
+#, kde-format
+msgid "All files"
+msgstr "сви фајлови"
+
+#: editor.cpp:157
+#, kde-format
+msgid ""
+"The file you try to open is not a valid KTurtle script, or is incompatible "
+"with this version of KTurtle.\n"
+"Cannot open %1"
+msgstr ""
+"Фајл који покушавате да отворите није исправна скрипта за К‑корњачу, или "
+"није сагласан са овом верзијом К‑корњаче.\n"
+"Не могу да отворим %1"
+
+#: editor.cpp:226 editor.cpp:232
+#, kde-format
+msgid "Could not save file."
+msgstr "Не могу да сачувам фајл."
+
+#: editor.cpp:249
+#, kde-format
+msgid "Save As"
+msgstr "Уписивање као"
+
+#: editor.cpp:263
+#, kde-format
+msgid ""
+"The program you are currently working on is not saved. By continuing you may "
+"lose the changes you have made."
+msgstr ""
+"Програм на коме тренутно радите није снимљен. Настављајући можете изгубити "
+"измјене које сте начинили."
+
+#: editor.cpp:265
+#, kde-format
+msgid "Unsaved File"
+msgstr "Неснимљени фајл"
+
+#: editor.cpp:266 editor.cpp:268
+#, kde-format
+msgid "&Discard Changes"
+msgstr "&Одбаци измјене"
+
+#: errordialog.cpp:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Errors"
+msgstr "Грешке"
+
+#: errordialog.cpp:41
+#, kde-format
+msgid ""
+"In this list you find the error(s) that resulted from running your code.\n"
+"Good luck!"
+msgstr ""
+"У овом списку су грешке до којих је дошло при извршавању вашег кода.\n"
+"Срећно!"
+
+#: errordialog.cpp:58
+#, kde-format
+msgid "line"
+msgstr "ред"
+
+#: errordialog.cpp:58
+#, kde-format
+msgid "description"
+msgstr "опис"
+
+#: errordialog.cpp:58
+#, kde-format
+msgid "code"
+msgstr "кôд"
+
+#: errordialog.cpp:71
+#, kde-format
+msgid "Hide Errors"
+msgstr "Сакриј грешке"
+
+#: errordialog.cpp:86
+#, kde-format
+msgid "No errors occurred yet."
+msgstr "Још нема грешака."
+
+#: inspector.cpp:35
+#, kde-format
+msgid "Variables"
+msgstr "Промјенљиве"
+
+#: inspector.cpp:42
+#, kde-format
+msgid "Functions"
+msgstr "Функције"
+
+#: inspector.cpp:49
+#, kde-format
+msgid "Tree"
+msgstr "Стабло"
+
+#: inspector.cpp:92 inspector.cpp:110
+#, kde-format
+msgid "name"
+msgstr "име"
+
+#: inspector.cpp:92
+#, kde-format
+msgid "value"
+msgstr "вриједност"
+
+#: inspector.cpp:92
+#, kde-format
+msgid "type"
+msgstr "тип"
+
+#: inspector.cpp:102
+#, kde-format
+msgid "No variables"
+msgstr "Нема промјенљивих"
+
+#: inspector.cpp:110
+#, kde-format
+msgid "parameters"
+msgstr "параметри"
+
+#: inspector.cpp:119
+#, kde-format
+msgid "No learned functions"
+msgstr "Нема научених функција"
+
+#: inspector.cpp:161
+#, kde-format
+msgctxt "undefined type of a variable"
+msgid "empty"
+msgstr "празно"
+
+#: inspector.cpp:167
+#, kde-format
+msgid "boolean"
+msgstr "логичка вриједност"
+
+#: inspector.cpp:170
+#, kde-format
+msgid "number"
+msgstr "број"
+
+#: inspector.cpp:173
+#, kde-format
+msgid "string"
+msgstr "ниска"
+
+#: inspector.cpp:205
+#, kde-format
+msgid "None"
+msgstr "нема"
+
+#: interpreter/executer.cpp:74
+#, kde-format
+msgid "Cannot return outside a function. "
+msgstr "Не могу да извршим „врати“ изван функције. "
+
+#: interpreter/executer.cpp:411
+#, kde-format
+msgid "The %1 command accepts no parameters."
+msgstr "Наредба %1 не узима ниједан параметар."
+
+#: interpreter/executer.cpp:421
+#, kde-format
+msgid "The %2 command was called with %3 but needs 1 parameter."
+msgid_plural "The %2 command was called with %3 but needs %1 parameters."
+msgstr[0] "Наредба %2 позвана је са %3, а захтијева %1 параметар."
+msgstr[1] "Наредба %2 позвана је са %3, а захтијева %1 параметра."
+msgstr[2] "Наредба %2 позвана је са %3, а захтијева %1 параметара."
+msgstr[3] "Наредба %2 позвана је са %3, а захтијева 1 параметар."
+
+#: interpreter/executer.cpp:429
+#, kde-format
+msgid "The %2 command was called with %3 but only accepts 1 parameter."
+msgid_plural ""
+"The %2 command was called with %3 but only accepts %1 parameters."
+msgstr[0] "Наредба %2 позвана је са %3, а прихвата само %1 параметар."
+msgstr[1] "Наредба %2 позвана је са %3, а прихвата само %1 параметра."
+msgstr[2] "Наредба %2 позвана је са %3, а прихвата само %1 параметара."
+msgstr[3] "Наредба %2 позвана је са %3, а прихвата само 1 параметар."
+
+#: interpreter/executer.cpp:452
+#, kde-format
+msgid "The %1 command only accepts a string as its parameter."
+msgstr "Наредба %1 прихвата само ниску као параметар."
+
+#: interpreter/executer.cpp:454
+#, kde-format
+msgid "The %1 command only accepts strings as its parameters."
+msgstr "Наредба %1 прихвата само ниске као параметре."
+
+#: interpreter/executer.cpp:459
+#, kde-format
+msgid "The %1 command only accepts a number as its parameter."
+msgstr "Наредба %1 прихвата само број као параметар."
+
+#: interpreter/executer.cpp:461
+#, kde-format
+msgid "The %1 command only accepts numbers as its parameters."
+msgstr "Наредба %1 прихвата само бројеве као параметре."
+
+#: interpreter/executer.cpp:466
+#, kde-format
+msgid "The %1 command only accepts an answer as its parameter."
+msgstr "Наредба %1 прихвата само одговор „тачно“ или „нетачно“ као параметар."
+
+#: interpreter/executer.cpp:468
+#, kde-format
+msgid "The %1 command only accepts answers as its parameters."
+msgstr "Наредба %1 прихвата само одговоре „тачно“ и „нетачно“ као параметре."
+
+#: interpreter/executer.cpp:542
+#, kde-format
+msgid "The variable '%1' was used without first being assigned to a value"
+msgstr ""
+"Промјенљива „%1“ употријебљена је прије него што јој је додијељена вриједност"
+
+#: interpreter/executer.cpp:562
+#, kde-format
+msgid "An unknown function named '%1' was called"
+msgstr "Позвана је непозната функција по имену „%1“"
+
+#: interpreter/executer.cpp:576
+#, kde-format
+msgid "The function '%1' was called with %2, while it should be called with %3"
+msgstr "Функција „%1“ позвана је са %2, а треба да се позове са %3"
+
+#: interpreter/executer.cpp:578 interpreter/executer.cpp:580
+#, kde-format
+msgctxt ""
+"The function '%1' was called with %2, while it should be called with %3"
+msgid "1 parameter"
+msgid_plural "%1 parameters"
+msgstr[0] "%1 параметром"
+msgstr[1] "%1 параметра"
+msgstr[2] "%1 параметара"
+msgstr[3] "1 параметром"
+
+#: interpreter/executer.cpp:803
+#, kde-format
+msgid "ASSERT failed"
+msgstr "Услов наредбе „потврди“ није испуњен"
+
+#: interpreter/executer.cpp:810
+#, kde-format
+msgid "'And' needs two variables"
+msgstr "Наредба „и“ захтијева двије промјенљиве"
+
+#: interpreter/executer.cpp:820
+#, kde-format
+msgid "'Or' needs two variables"
+msgstr "Наредба „или“ захтијева двије промјенљиве"
+
+#: interpreter/executer.cpp:831
+#, kde-format
+msgid "I need something to do a not on"
+msgstr "Треба ми нешто на шта ћу примијенити „не“"
+
+#: interpreter/executer.cpp:840
+#, kde-format
+msgid "I cannot do a '==' without 2 variables"
+msgstr "Не могу да извршим „==“ без 2 промјенљиве"
+
+#: interpreter/executer.cpp:849
+#, kde-format
+msgid "I cannot do a '!=' without 2 variables"
+msgstr "Не могу да извршим „!=“ без 2 промјенљиве"
+
+#: interpreter/executer.cpp:858
+#, kde-format
+msgid "I cannot do a '>' without 2 variables"
+msgstr "Не могу да извршим „>“ без 2 промјенљиве"
+
+#: interpreter/executer.cpp:867
+#, kde-format
+msgid "I cannot do a '<' without 2 variables"
+msgstr "Не могу да извршим „<“ без 2 промјенљиве"
+
+#: interpreter/executer.cpp:876
+#, kde-format
+msgid "I cannot do a '>=' without 2 variables"
+msgstr "Не могу да извршим „>=“ без 2 промјенљиве"
+
+#: interpreter/executer.cpp:885
+#, kde-format
+msgid "I cannot do a '<=' without 2 variables"
+msgstr "Не могу да извршим „<=“ без 2 промјенљиве"
+
+#: interpreter/executer.cpp:894
+#, kde-format
+msgid "You need two numbers or string to do an addition"
+msgstr "За сабирање су потребна два броја или двије ниске"
+
+#: interpreter/executer.cpp:907
+#, kde-format
+msgid "You need two numbers to subtract"
+msgstr "За одузимање су потребна два броја"
+
+#: interpreter/executer.cpp:914
+#, kde-format
+msgid "You tried to subtract from a non-number, '%1'"
+msgstr "Покушали сте да одузмете од „%1“, што није број"
+
+#: interpreter/executer.cpp:916
+#, kde-format
+msgid "You tried to subtract a non-number, '%1'"
+msgstr "Покушали сте да одузмете „%1“, што није број"
+
+#: interpreter/executer.cpp:923
+#, kde-format
+msgid "You need two numbers to multiplicate"
+msgstr "За множење су потребна два броја"
+
+#: interpreter/executer.cpp:930
+#, kde-format
+msgid "You tried to multiplicate a non-number, '%1'"
+msgstr "Покушали сте да помножите „%1“, што није број"
+
+#: interpreter/executer.cpp:932
+#, kde-format
+msgid "You tried to multiplicate by a non-number, '%1'"
+msgstr "Покушали сте да множите са „%1“, што није број"
+
+#: interpreter/executer.cpp:939
+#, kde-format
+msgid "You need two numbers to divide"
+msgstr "За дијељење су потребна два броја"
+
+#: interpreter/executer.cpp:944
+#, kde-format
+msgid "You tried to divide by zero"
+msgstr "Покушали сте да дијелите са нулом"
+
+#: interpreter/executer.cpp:950
+#, kde-format
+msgid "You tried to divide a non-number, '%1'"
+msgstr "Покушали сте да подијелите „%1“, што није број"
+
+#: interpreter/executer.cpp:952
+#, kde-format
+msgid "You tried to divide by a non-number, '%1'"
+msgstr "Покушали сте да дијелите са „%1“, што није број"
+
+#: interpreter/executer.cpp:959
+#, kde-format
+msgid "You need two numbers to raise a power"
+msgstr "За степеновање су потребна два броја"
+
+#: interpreter/executer.cpp:970
+#, kde-format
+msgid "The result of an exponentiation was too large"
+msgstr "Резултат степеновања је превелик"
+
+#: interpreter/executer.cpp:976
+#, kde-format
+msgid "You tried to raise a non-number to a power, '%1'"
+msgstr "Покушали сте да степенујете „%1“, што није број"
+
+#: interpreter/executer.cpp:978
+#, kde-format
+msgid "You tried to raise the power of a non-number, '%1'"
+msgstr "Покушали сте да степенујете изложиоцем „%1“, који није број"
+
+#: interpreter/executer.cpp:985
+#, kde-format
+msgid "You need one variable and a value or variable to do a '='"
+msgstr ""
+"За „=“ су потребне једна промјенљива и вриједност или друга промјенљива"
+
+#: interpreter/executer.cpp:1004
+#, kde-format
+msgid "The function '%1' is already defined."
+msgstr "Функција „%1“ је већ дефинисана."
+
+#: interpreter/executer.cpp:1073
+#, kde-format
+msgid ""
+"Polygon needs between 2 and 4 parameters: corners, size, and optionally "
+"rotation and spoke ratio"
+msgstr ""
+"Полигон захтијева од 2 до 4 параметра: број углова, величину и, опционо, "
+"ротацију и однос кракова"
+
+#: interpreter/executer.cpp:1086
+#, kde-format
+msgid "A polygon must have between 3 and 10 corners"
+msgstr "Полигон мора имати од 3 до 10 углова"
+
+#: interpreter/executer.cpp:1091
+#, kde-format
+msgid "Polygon side must not be negative"
+msgstr "Страница полигона не смије бити негативна"
+
+#: interpreter/executer.cpp:1096
+#, kde-format
+msgid "Spoke ratio must be greater than 0 and at most 1"
+msgstr "Однос кракова мора бити већи од 0 и највише 1"
+
+#: interpreter/executer.cpp:1107
+#, kde-format
+msgid ""
+"Ellipse needs between 1 and 3 parameters: width, optionally height, and "
+"optionally rotation"
+msgstr ""
+"Елипса захтијева од 1 до 3 параметра: ширину и, опционо, висину и ротацију"
+
+#: interpreter/executer.cpp:1119
+#, kde-format
+msgid "Ellipse width and height must not be negative"
+msgstr "Ширина и висина елипсе не смију бити негативне"
+
+#: interpreter/executer.cpp:1130
+#, kde-format
+msgid ""
+"Rectangle needs 2 or 3 parameters: width, height, and optionally rotation"
+msgstr ""
+"Правоугаоник захтијева 2 или 3 параметра: ширину, висину и, опционо, ротацију"
+
+#: interpreter/executer.cpp:1142
+#, kde-format
+msgid "Rectangle width and height must not be negative"
+msgstr "Ширина и висина правоугаоника не смију бити негативне"
+
+#: interpreter/executer.cpp:1153
+#, kde-format
+msgid ""
+"Triangle needs 3 or 4 parameters: sideA, sideB, sideC, and optionally "
+"rotation"
+msgstr ""
+"Троугао захтијева 3 или 4 параметра: страницу А, страницу Б, страницу Ц и, "
+"опционо, ротацију"
+
+#: interpreter/executer.cpp:1166
+#, kde-format
+msgid "Triangle side lengths must be positive numbers"
+msgstr "Дужине страница троугла морају бити позитивни бројеви"
+
+#: interpreter/executer.cpp:1171
+#, kde-format
+msgid "The given side lengths cannot form a triangle"
+msgstr "Од задатих дужина страница не може да се направи троугао"
+
+#: interpreter/executer.cpp:1244 interpreter/executer.cpp:1272
+#, kde-format
+msgid "The command %1 takes either a string or %2 numbers"
+msgstr "Наредба %1 прихвата или ниску или %2 броја"
+
+#: interpreter/executer.cpp:1445
+#, kde-format
+msgid "Can't do a sqrt of a negative number"
+msgstr "Не могу да израчунам коријен негативног броја"
+
+#: interpreter/parser.cpp:39
+#, kde-format
+msgid "Expected a command, instead got '%1'"
+msgstr "Очекивана је наредба, а добијено је „%1“"
+
+#: interpreter/parser.cpp:70
+#, kde-format
+msgid "Could not understand '%1'"
+msgstr "Не могу да разумијем „%1“"
+
+#: interpreter/parser.cpp:105
+#, kde-format
+msgid "A comma was expected here..."
+msgstr "Овдје је очекиван зарез..."
+
+#: interpreter/parser.cpp:108
+#, kde-format
+msgid "Did not expect '%1', instead expected the line to end after %2"
+msgstr "„%1“ није очекивано, ред је требало да се заврши послије %2"
+
+#: interpreter/parser.cpp:111
+#, kde-format
+msgid "Expected an assignment, '=', after the variable '%1'"
+msgstr "Очекивана је додјела, „=“, послије промјенљиве „%1“"
+
+#: interpreter/parser.cpp:114
+#, kde-format
+msgid "Did not expect '%1', instead expected a closing parenthesis, ')'"
+msgstr "„%1“ није очекивано, требало је да стоји затворена заграда, „)“"
+
+#: interpreter/parser.cpp:117
+#, kde-format
+msgid "Expected 'to' after 'for'"
+msgstr "Очекивано је „до“ послије „за“"
+
+#: interpreter/parser.cpp:120
+#, kde-format
+msgid "Expected a name for a command after 'learn' command"
+msgstr "Очекивано је име наредбе послије наредбе „научи“"
+
+#: interpreter/parser.cpp:282
+#, kde-format
+msgid "You cannot put '%1' here."
+msgstr "Не можете ставити „%1“ овдје."
+
+#: interpreter/parser.cpp:317
+#, kde-format
+msgid ""
+"Text string was not properly closed, expected a double quote, ' \" ', to "
+"close the string."
+msgstr ""
+"Ниска није правилно затворена, очекиван је двоструки наводник, „ \" “, на "
+"крају ниске."
+
+#: interpreter/parser.cpp:644
+#, kde-format
+msgid "'for' was called wrongly"
+msgstr "Наредба „за“ је погрешно позвана"
+
+#: interpreter/parser.cpp:715
+#, kde-format
+msgid "Expected a scope after the 'learn' command"
+msgstr "Очекиван је блок наредби послије наредбе „научи“"
+
+#: interpreter/translator.cpp:94
+#, kde-format
+msgctxt ""
+"You are about to translate the 'True' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "true"
+msgstr "тачно"
+
+#: interpreter/translator.cpp:102
+#, kde-format
+msgctxt ""
+"You are about to translate the 'False' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "false"
+msgstr "нетачно"
+
+#: interpreter/translator.cpp:122
+#, kde-format
+msgctxt ""
+"You are about to translate the 'ArgumentSeparator' COMMAND, there are some "
+"rules on how to translate it.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn how to properly translate it."
+msgid ","
+msgstr ","
+
+#: interpreter/translator.cpp:130
+#, kde-format
+msgctxt ""
+"You are about to translate the 'DecimalSeparator' COMMAND, there are some "
+"rules on how to translate it.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn how to properly translate it."
+msgid "."
+msgstr "."
+
+#: interpreter/translator.cpp:138
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Exit' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "exit"
+msgstr "изађи"
+
+#: interpreter/translator.cpp:146
+#, kde-format
+msgctxt ""
+"You are about to translate the 'If' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "if"
+msgstr "ако"
+
+#: interpreter/translator.cpp:154
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Else' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "else"
+msgstr "иначе"
+
+#: interpreter/translator.cpp:162
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Repeat' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "repeat"
+msgstr "понови"
+
+#: interpreter/translator.cpp:170
+#, kde-format
+msgctxt ""
+"You are about to translate the 'While' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "while"
+msgstr "док"
+
+#: interpreter/translator.cpp:178
+#, kde-format
+msgctxt ""
+"You are about to translate the 'For' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "for"
+msgstr "за"
+
+#: interpreter/translator.cpp:186
+#, kde-format
+msgctxt ""
+"You are about to translate the 'To' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "to"
+msgstr "до"
+
+#: interpreter/translator.cpp:194
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Step' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "step"
+msgstr "корак"
+
+#: interpreter/translator.cpp:202
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Break' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "break"
+msgstr "прекини"
+
+#: interpreter/translator.cpp:210
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Return' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "return"
+msgstr "врати"
+
+#: interpreter/translator.cpp:218
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Wait' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "wait"
+msgstr "чекај"
+
+#: interpreter/translator.cpp:226
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Assert' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "assert"
+msgstr "потврди"
+
+#: interpreter/translator.cpp:234
+#, kde-format
+msgctxt ""
+"You are about to translate the 'And' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "and"
+msgstr "и"
+
+#: interpreter/translator.cpp:242
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Or' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "or"
+msgstr "или"
+
+#: interpreter/translator.cpp:250
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Not' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "not"
+msgstr "не"
+
+#: interpreter/translator.cpp:282
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Learn' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "learn"
+msgstr "научи"
+
+#: interpreter/translator.cpp:290
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Reset' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "reset"
+msgstr "ресетуј"
+
+#: interpreter/translator.cpp:298
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Clear' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "clear"
+msgstr "очисти"
+
+#: interpreter/translator.cpp:306
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Clear' COMMAND ALIAS, there are some rules "
+"on how to translate it.Please see https://edu.kde.org/kturtle/translator.php "
+"to learn how to properly translate it."
+msgid "ccl"
+msgstr "оч"
+
+#: interpreter/translator.cpp:314
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Center' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "center"
+msgstr "центар"
+
+#: interpreter/translator.cpp:322
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Go' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "go"
+msgstr "иди"
+
+#: interpreter/translator.cpp:330
+#, kde-format
+msgctxt ""
+"You are about to translate the 'GoX' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "gox"
+msgstr "иди_икс"
+
+#: interpreter/translator.cpp:338
+#, kde-format
+msgctxt ""
+"You are about to translate the 'GoX' COMMAND ALIAS, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "gx"
+msgstr "ик"
+
+#: interpreter/translator.cpp:346
+#, kde-format
+msgctxt ""
+"You are about to translate the 'GoY' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "goy"
+msgstr "иди_ипсилон"
+
+#: interpreter/translator.cpp:354
+#, kde-format
+msgctxt ""
+"You are about to translate the 'GoY' COMMAND ALIAS, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "gy"
+msgstr "ип"
+
+#: interpreter/translator.cpp:362
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Forward' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "forward"
+msgstr "напријед"
+
+#: interpreter/translator.cpp:370 interpreter/translator.cpp:410
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Polygon' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "polygon"
+msgstr "полигон"
+
+#: interpreter/translator.cpp:378 interpreter/translator.cpp:418
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Ellipse' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "ellipse"
+msgstr "елипса"
+
+#: interpreter/translator.cpp:386 interpreter/translator.cpp:426
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Rectangle' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "rectangle"
+msgstr "правоугаоник"
+
+#: interpreter/translator.cpp:394 interpreter/translator.cpp:434
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Triangle' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "triangle"
+msgstr "троугао"
+
+#: interpreter/translator.cpp:402
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Forward' COMMAND ALIAS, there are some rules "
+"on how to translate it.Please see https://edu.kde.org/kturtle/translator.php "
+"to learn how to properly translate it."
+msgid "fw"
+msgstr "нп"
+
+#: interpreter/translator.cpp:442
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Backward' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "backward"
+msgstr "назад"
+
+#: interpreter/translator.cpp:450
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Backward' COMMAND ALIAS, there are some "
+"rules on how to translate it.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn how to properly translate it."
+msgid "bw"
+msgstr "нз"
+
+#: interpreter/translator.cpp:458
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Direction' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "direction"
+msgstr "смјер"
+
+#: interpreter/translator.cpp:466
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Direction' COMMAND ALIAS, there are some "
+"rules on how to translate it.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn how to properly translate it."
+msgid "dir"
+msgstr "см"
+
+#: interpreter/translator.cpp:474
+#, kde-format
+msgctxt ""
+"You are about to translate the 'TurnLeft' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "turnleft"
+msgstr "налијево"
+
+#: interpreter/translator.cpp:482
+#, kde-format
+msgctxt ""
+"You are about to translate the 'TurnLeft' COMMAND ALIAS, there are some "
+"rules on how to translate it.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn how to properly translate it."
+msgid "tl"
+msgstr "нл"
+
+#: interpreter/translator.cpp:490
+#, kde-format
+msgctxt ""
+"You are about to translate the 'TurnRight' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "turnright"
+msgstr "надесно"
+
+#: interpreter/translator.cpp:498
+#, kde-format
+msgctxt ""
+"You are about to translate the 'TurnRight' COMMAND ALIAS, there are some "
+"rules on how to translate it.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn how to properly translate it."
+msgid "tr"
+msgstr "нд"
+
+#: interpreter/translator.cpp:506
+#, kde-format
+msgctxt ""
+"You are about to translate the 'PenWidth' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "penwidth"
+msgstr "дебљина_пера"
+
+#: interpreter/translator.cpp:514
+#, kde-format
+msgctxt ""
+"You are about to translate the 'PenWidth' COMMAND ALIAS, there are some "
+"rules on how to translate it.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn how to properly translate it."
+msgid "pw"
+msgstr "дп"
+
+#: interpreter/translator.cpp:522
+#, kde-format
+msgctxt ""
+"You are about to translate the 'PenUp' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "penup"
+msgstr "подигни_перо"
+
+#: interpreter/translator.cpp:530
+#, kde-format
+msgctxt ""
+"You are about to translate the 'PenUp' COMMAND ALIAS, there are some rules "
+"on how to translate it.Please see https://edu.kde.org/kturtle/translator.php "
+"to learn how to properly translate it."
+msgid "pu"
+msgstr "пп"
+
+#: interpreter/translator.cpp:538
+#, kde-format
+msgctxt ""
+"You are about to translate the 'PenDown' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "pendown"
+msgstr "спусти_перо"
+
+#: interpreter/translator.cpp:546
+#, kde-format
+msgctxt ""
+"You are about to translate the 'PenDown' COMMAND ALIAS, there are some rules "
+"on how to translate it.Please see https://edu.kde.org/kturtle/translator.php "
+"to learn how to properly translate it."
+msgid "pd"
+msgstr "сп"
+
+#: interpreter/translator.cpp:554
+#, kde-format
+msgctxt ""
+"You are about to translate the 'PenColor' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "pencolor"
+msgstr "боја_пера"
+
+#: interpreter/translator.cpp:562
+#, kde-format
+msgctxt ""
+"You are about to translate the 'PenColor' COMMAND ALIAS, there are some "
+"rules on how to translate it.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn how to properly translate it."
+msgid "pc"
+msgstr "бп"
+
+#: interpreter/translator.cpp:570
+#, kde-format
+msgctxt ""
+"You are about to translate the 'CanvasColor' COMMAND, there are some rules "
+"on how to translate it.Please see https://edu.kde.org/kturtle/translator.php "
+"to learn how to properly translate it."
+msgid "canvascolor"
+msgstr "боја_платна"
+
+#: interpreter/translator.cpp:578
+#, kde-format
+msgctxt ""
+"You are about to translate the 'CanvasColor' COMMAND ALIAS, there are some "
+"rules on how to translate it.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn how to properly translate it."
+msgid "cc"
+msgstr "бпл"
+
+#: interpreter/translator.cpp:586
+#, kde-format
+msgctxt ""
+"You are about to translate the 'CanvasSize' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "canvassize"
+msgstr "величина_платна"
+
+#: interpreter/translator.cpp:594
+#, kde-format
+msgctxt ""
+"You are about to translate the 'CanvasSize' COMMAND ALIAS, there are some "
+"rules on how to translate it.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn how to properly translate it."
+msgid "cs"
+msgstr "впл"
+
+#: interpreter/translator.cpp:602
+#, kde-format
+msgctxt ""
+"You are about to translate the 'SpriteShow' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "spriteshow"
+msgstr "прикажи_корњачу"
+
+#: interpreter/translator.cpp:610
+#, kde-format
+msgctxt ""
+"You are about to translate the 'SpriteShow' COMMAND ALIAS, there are some "
+"rules on how to translate it.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn how to properly translate it."
+msgid "ss"
+msgstr "пк"
+
+#: interpreter/translator.cpp:618
+#, kde-format
+msgctxt ""
+"You are about to translate the 'SpriteHide' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "spritehide"
+msgstr "сакриј_корњачу"
+
+#: interpreter/translator.cpp:626
+#, kde-format
+msgctxt ""
+"You are about to translate the 'SpriteHide' COMMAND ALIAS, there are some "
+"rules on how to translate it.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn how to properly translate it."
+msgid "sh"
+msgstr "ск"
+
+#: interpreter/translator.cpp:634
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Print' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "print"
+msgstr "испиши"
+
+#: interpreter/translator.cpp:642
+#, kde-format
+msgctxt ""
+"You are about to translate the 'FontSize' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "fontsize"
+msgstr "величина_фонта"
+
+#: interpreter/translator.cpp:650
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Random' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "random"
+msgstr "насумично"
+
+#: interpreter/translator.cpp:658
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Random' COMMAND ALIAS, there are some rules "
+"on how to translate it.Please see https://edu.kde.org/kturtle/translator.php "
+"to learn how to properly translate it."
+msgid "rnd"
+msgstr "нс"
+
+#: interpreter/translator.cpp:666
+#, kde-format
+msgctxt ""
+"You are about to translate the 'GetX' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "getx"
+msgstr "узми_икс"
+
+#: interpreter/translator.cpp:674
+#, kde-format
+msgctxt ""
+"You are about to translate the 'GetY' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "gety"
+msgstr "узми_ипсилон"
+
+#: interpreter/translator.cpp:682
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Message' COMMAND, there are some rules on "
+"how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "message"
+msgstr "порука"
+
+#: interpreter/translator.cpp:690
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Ask' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "ask"
+msgstr "питај"
+
+#: interpreter/translator.cpp:698
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Pi' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "pi"
+msgstr "пи"
+
+#: interpreter/translator.cpp:706
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Tan' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "tan"
+msgstr "тан"
+
+#: interpreter/translator.cpp:714
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Sin' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "sin"
+msgstr "син"
+
+#: interpreter/translator.cpp:722
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Cos' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "cos"
+msgstr "кос"
+
+#: interpreter/translator.cpp:730
+#, kde-format
+msgctxt ""
+"You are about to translate the 'ArcTan' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "arctan"
+msgstr "арктан"
+
+#: interpreter/translator.cpp:738
+#, kde-format
+msgctxt ""
+"You are about to translate the 'ArcSin' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "arcsin"
+msgstr "арксин"
+
+#: interpreter/translator.cpp:746
+#, kde-format
+msgctxt ""
+"You are about to translate the 'ArcCos' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "arccos"
+msgstr "арккос"
+
+#: interpreter/translator.cpp:754
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Sqrt' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "sqrt"
+msgstr "коријен"
+
+#: interpreter/translator.cpp:762
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Round' COMMAND, there are some rules on how "
+"to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
+"learn how to properly translate it."
+msgid "round"
+msgstr "заокружи"
+
+#: interpreter/translator.cpp:770
+#, kde-format
+msgctxt ""
+"You are about to translate the 'GetDirection' COMMAND, there are some rules "
+"on how to translate it.Please see https://edu.kde.org/kturtle/translator.php "
+"to learn how to properly translate it."
+msgid "getdirection"
+msgstr "узми_смјер"
+
+#: interpreter/translator.cpp:778
+#, kde-format
+msgctxt ""
+"You are about to translate the 'Mod' COMMAND, there are some rules on how to "
+"translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
+"how to properly translate it."
+msgid "mod"
+msgstr "остатак"
+
+#: interpreter/translator.cpp:794
+#, kde-format
+msgctxt ""
+"This is an EXAMPLE NAME in KTurtle.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn know how to properly translate it."
+msgid "triangle"
+msgstr "Троугао"
+
+#: interpreter/translator.cpp:806
+#, kde-format
+msgctxt ""
+"This is an EXAMPLE NAME in KTurtle.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn know how to properly translate it."
+msgid "curly"
+msgstr "Коврџа"
+
+#: interpreter/translator.cpp:824
+#, kde-format
+msgctxt ""
+"This is an EXAMPLE NAME in KTurtle.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn know how to properly translate it."
+msgid "arrow"
+msgstr "Стрелица"
+
+#: interpreter/translator.cpp:851
+#, kde-format
+msgctxt ""
+"This is an EXAMPLE NAME in KTurtle.Please see https://edu.kde.org/kturtle/"
+"translator.php to learn know how to properly translate it."
+msgid "flower"
+msgstr "Цвијет"
+
+#. i18n: ectx: Menu (file)
+#: kturtleui.rc:6
+#, kde-format
+msgid "&File"
+msgstr "&Фајл"
+
+#. i18n: ectx: Menu (examples)
+#: kturtleui.rc:11
+#, kde-format
+msgid "&Examples"
+msgstr "&Примјери"
+
+#. i18n: ectx: Menu (edit)
+#: kturtleui.rc:24
+#, kde-format
+msgid "&Edit"
+msgstr "&Уређивање"
+
+#. i18n: ectx: Menu (canvas)
+#: kturtleui.rc:41 mainwindow.cpp:530 mainwindow.cpp:552
+#, kde-format
+msgid "&Canvas"
+msgstr "П&латно"
+
+#. i18n: ectx: Menu (run)
+#: kturtleui.rc:47 mainwindow.cpp:304 mainwindow.cpp:474
+#, kde-format
+msgid "&Run"
+msgstr "По&крени"
+
+#. i18n: ectx: Menu (tools)
+#: kturtleui.rc:52
+#, kde-format
+msgid "&Tools"
+msgstr "&Алатке"
+
+#. i18n: ectx: Menu (changeSprite)
+#: kturtleui.rc:55
+#, kde-format
+msgid "&Change Icon"
+msgstr "&Промијени иконицу"
+
+#. i18n: ectx: Menu (settings)
+#: kturtleui.rc:65
+#, kde-format
+msgid "&Settings"
+msgstr "&Подешавање"
+
+#. i18n: ectx: Menu (language)
+#: kturtleui.rc:68
+#, kde-format
+msgid "&Script Language"
+msgstr "Језик с&крипте"
+
+#. i18n: ectx: Menu (help)
+#: kturtleui.rc:78
+#, kde-format
+msgid "&Help"
+msgstr "По&моћ"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: kturtleui.rc:83
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Главна трака"
+
+#: main.cpp:32
+#, kde-format
+msgid "KTurtle"
+msgstr "К‑корњача"
+
+#: main.cpp:34
+#, kde-format
+msgid "https://edu.kde.org/kturtle"
+msgstr "https://edu.kde.org/kturtle"
+
+#: main.cpp:36
+#, kde-format
+msgid ""
+"KTurtle is an educational programming environment that aims to make learning "
+"how to program as easy as possible. To achieve this KTurtle makes all "
+"programming tools available from the user interface. The programming "
+"language used is TurtleScript which allows its commands to be translated."
+msgstr ""
+"К‑корњача је образовно програмерско окружење које настоји да учење "
+"програмирања учини што лакшим. Зато су све програмерске алатке доступне из "
+"корисничког сучеља. Користи се програмски језик TurtleScript, чије се "
+"наредбе могу преводити."
+
+#: main.cpp:38
+#, kde-format
+msgid "(c) 2003-2009 Cies Breijs"
+msgstr "© 2003–2009, Cies Breijs"
+
+#: main.cpp:40
+#, kde-format
+msgid "Cies Breijs"
+msgstr "Cies Breijs"
+
+#: main.cpp:40
+#, kde-format
+msgid "Initiator and core developer"
+msgstr "Покретач и средишњи програмер"
+
+#: main.cpp:41
+#, kde-format
+msgid "Niels Slot"
+msgstr "Niels Slot"
+
+#: main.cpp:41 main.cpp:42
+#, kde-format
+msgid "Core developer"
+msgstr "Средишњи програмер"
+
+#: main.cpp:42
+#, kde-format
+msgid "Mauricio Piacentini"
+msgstr "Мауричо Пјаћентини"
+
+#: main.cpp:52
+#, kde-format
+msgid "File or URL to open (in the GUI mode)"
+msgstr "Фајл или УРЛ за отварање (у режиму ГУИ‑ја)"
+
+#: main.cpp:55
+#, kde-format
+msgid ""
+"Starts KTurtle in D-Bus mode (without a GUI), good for automated unit test "
+"scripts"
+msgstr ""
+"Покреће К‑корњачу у режиму д‑буса (без ГУИ‑ја), погодно за аутоматизоване "
+"скрипте јединичних проба"
+
+#: main.cpp:57
+#, kde-format
+msgid ""
+"Starts KTurtle in testing mode (without a GUI), directly runs the specified "
+"local file"
+msgstr ""
+"Покреће К‑корњачу у пробном режиму (без ГУИ‑ја) и одмах извршава задати "
+"локални фајл"
+
+#: main.cpp:60
+#, kde-format
+msgid ""
+"Specifies the localization language by a language code, defaults to \"en_US"
+"\" (only works in testing mode)"
+msgstr ""
+"Задаје језик локализације помоћу кода језика, подразумијевано „en_US“ (ради "
+"само у пробном режиму)"
+
+#: main.cpp:65
+#, kde-format
+msgid ""
+"Translates turtle code to embeddable C++ example strings (for developers "
+"only)"
+msgstr ""
+"Преводи кôд за корњачу у угњездиве Ц++ ниске примјера (само за програмере)"
+
+#: mainwindow.cpp:66
+#, kde-format
+msgctxt "@info:status the application is ready for commands"
+msgid "Ready"
+msgstr "Спреман"
+
+#: mainwindow.cpp:180
+#, kde-format
+msgid "Create a new file"
+msgstr "Направи нови фајл"
+
+#: mainwindow.cpp:181
+#, kde-format
+msgid "New File: Create a new file"
+msgstr "Нови фајл: Направи нови фајл"
+
+#: mainwindow.cpp:184
+#, kde-format
+msgid "Open an existing file"
+msgstr "Отвори постојећи фајл"
+
+#: mainwindow.cpp:185
+#, kde-format
+msgid "Open File: Open an existing file"
+msgstr "Отвори фајл: Отвори постојећи фајл"
+
+#: mainwindow.cpp:190
+#, kde-format
+msgid "Open a recently used file"
+msgstr "Отвори недавно коришћени фајл"
+
+#: mainwindow.cpp:191
+#, kde-format
+msgid "Open Recent File: Open a recently used file"
+msgstr "Отвори недавни фајл: Отвори недавно коришћени фајл"
+
+#: mainwindow.cpp:193
+#, kde-format
+msgid "Get more examples..."
+msgstr "Добави још примјера..."
+
+#: mainwindow.cpp:202
+#, kde-format
+msgid "Save the current file to disk"
+msgstr "Сачувај текући фајл на диск"
+
+#: mainwindow.cpp:203
+#, kde-format
+msgid "Save File: Save the current file to disk"
+msgstr "Сачувај фајл: Сачувај текући фајл на диск"
+
+#: mainwindow.cpp:207
+#, kde-format
+msgid "Save the current file under a different name"
+msgstr "Сачувај текући фајл под другим именом"
+
+#: mainwindow.cpp:208
+#, kde-format
+msgid "Save File As: Save the current file under a different name"
+msgstr "Сачувај фајл као: Сачувај текући фајл под другим именом"
+
+#: mainwindow.cpp:211
+#, kde-format
+msgid "Export to &HTML..."
+msgstr "&Извези у ХТМЛ..."
+
+#: mainwindow.cpp:212
+#, kde-format
+msgid "Export the contents of the editor as HTML"
+msgstr "Извези садржај уређивача као ХТМЛ"
+
+#: mainwindow.cpp:213
+#, kde-format
+msgid "Export to HTML: Export the contents of the editor as HTML"
+msgstr "Извези у ХТМЛ: Извези садржај уређивача као ХТМЛ"
+
+#: mainwindow.cpp:217
+#, kde-format
+msgid "Print the code"
+msgstr "Штампај кôд"
+
+#: mainwindow.cpp:218
+#, kde-format
+msgid "Print: Print the code"
+msgstr "Штампај: Штампај кôд"
+
+#: mainwindow.cpp:221
+#, kde-format
+msgid "Quit KTurtle"
+msgstr "Напусти К‑корњачу"
+
+#: mainwindow.cpp:222
+#, kde-format
+msgid "Quit: Quit KTurtle"
+msgstr "Напусти: Напусти К‑корњачу"
+
+#: mainwindow.cpp:226
+#, kde-format
+msgid "Undo a change in the editor"
+msgstr "Опозови измјену у уређивачу"
+
+#: mainwindow.cpp:227
+#, kde-format
+msgid "Undo: Undo a change in the editor"
+msgstr "Опозови: Опозови измјену у уређивачу"
+
+#: mainwindow.cpp:232
+#, kde-format
+msgid "Redo a previously undone change in the editor"
+msgstr "Понови претходно опозвану измјену у уређивачу"
+
+#: mainwindow.cpp:233
+#, kde-format
+msgid "Redo: Redo a previously undone change in the editor"
+msgstr "Понови: Понови претходно опозвану измјену у уређивачу"
+
+#: mainwindow.cpp:238
+#, kde-format
+msgid "Cut the selected text to the clipboard"
+msgstr "Исијеци изабрани текст у клипборд"
+
+#: mainwindow.cpp:239
+#, kde-format
+msgid "Cut: Cut the selected text to the clipboard"
+msgstr "Исијеци: Исијеци изабрани текст у клипборд"
+
+#: mainwindow.cpp:244
+#, kde-format
+msgid "Copy the selected text to the clipboard"
+msgstr "Копирај изабрани текст у клипборд"
+
+#: mainwindow.cpp:245
+#, kde-format
+msgid "Copy: Copy the selected text to the clipboard"
+msgstr "Копирај: Копирај изабрани текст у клипборд"
+
+#: mainwindow.cpp:250
+#, kde-format
+msgid "Paste the clipboard's content into the current selection"
+msgstr "Налијепи садржај клипборда у текући избор"
+
+#: mainwindow.cpp:251
+#, kde-format
+msgid "Paste: Paste the clipboard's content into the current selection"
+msgstr "Налијепи: Налијепи садржај клипборда у текући избор"
+
+#: mainwindow.cpp:254
+#, kde-format
+msgid "Select all the code in the editor"
+msgstr "Изабери сав кôд у уређивачу"
+
+#: mainwindow.cpp:255
+#, kde-format
+msgid "Select All: Select all the code in the editor"
+msgstr "Изабери све: Изабери сав кôд у уређивачу"
+
+#: mainwindow.cpp:258
+#, kde-format
+msgid "Overwrite Mode"
+msgstr "Режим пребрисавања"
+
+#: mainwindow.cpp:260
+#, kde-format
+msgid "Toggle between the 'insert' and 'overwrite' mode"
+msgstr "Пребацуј између режима „уметања“ и „пребрисавања“"
+
+#: mainwindow.cpp:261
+#, kde-format
+msgid "Overwrite Mode: Toggle between the 'insert' and 'overwrite' mode"
+msgstr "Режим пребрисавања: Пребацуј између режима „уметања“ и „пребрисавања“"
+
+#: mainwindow.cpp:268
+#, kde-format
+msgid "Search through the code in the editor"
+msgstr "Претражи кôд у уређивачу"
+
+#: mainwindow.cpp:269
+#, kde-format
+msgid "Find: Search through the code in the editor"
+msgstr "Нађи: Претражи кôд у уређивачу"
+
+#: mainwindow.cpp:272
+#, kde-format
+msgid "Continue searching through the code in the editor"
+msgstr "Настави претрагу кода у уређивачу"
+
+#: mainwindow.cpp:273
+#, kde-format
+msgid "Find Next: Continue searching through the code in the editor"
+msgstr "Нађи сљедеће: Настави претрагу кода у уређивачу"
+
+#: mainwindow.cpp:276
+#, kde-format
+msgid "Continue searching backwards through the code in the editor"
+msgstr "Настави претрагу кода у уређивачу уназад"
+
+#: mainwindow.cpp:277
+#, kde-format
+msgid ""
+"Find Previous: Continue searching backwards through the code in the editor"
+msgstr "Нађи претходно: Настави претрагу кода у уређивачу уназад"
+
+#: mainwindow.cpp:286
+#, kde-format
+msgid "Export to &Image (PNG)..."
+msgstr "Извези у &слику (ПНГ)..."
+
+#: mainwindow.cpp:287
+#, kde-format
+msgid "Export the current canvas to a PNG raster image"
+msgstr "Извези текуће платно у ПНГ растерску слику"
+
+#: mainwindow.cpp:288
+#, kde-format
+msgid "Export to PNG: Export the current canvas to a PNG raster image"
+msgstr "Извези у ПНГ: Извези текуће платно у ПНГ растерску слику"
+
+#: mainwindow.cpp:292
+#, kde-format
+msgid "Export to &Drawing (SVG)..."
+msgstr "Извези у &цртеж (СВГ)..."
+
+#: mainwindow.cpp:293
+#, kde-format
+msgid "Export the current canvas to Scalable Vector Graphics"
+msgstr "Извези текуће платно у скалабилну векторску графику"
+
+#: mainwindow.cpp:294
+#, kde-format
+msgid "Export to SVG: Export the current canvas to Scalable Vector Graphics"
+msgstr "Извези у СВГ: Извези текуће платно у скалабилну векторску графику"
+
+#: mainwindow.cpp:297
+#, kde-format
+msgid "&Print Canvas..."
+msgstr "&Штампај платно..."
+
+#: mainwindow.cpp:299
+#, kde-format
+msgid "Print the canvas"
+msgstr "Штампај платно"
+
+#: mainwindow.cpp:300
+#, kde-format
+msgid "Print: Print the canvas"
+msgstr "Штампај: Штампај платно"
+
+#: mainwindow.cpp:307
+#, kde-format
+msgid "Execute the program"
+msgstr "Изврши програм"
+
+#: mainwindow.cpp:308
+#, kde-format
+msgid "Run: Execute the program"
+msgstr "Покрени: Изврши програм"
+
+#: mainwindow.cpp:311
+#, kde-format
+msgid "&Pause"
+msgstr "&Паузирај"
+
+#: mainwindow.cpp:315
+#, kde-format
+msgid "Pause execution"
+msgstr "Паузирај извршавање"
+
+#: mainwindow.cpp:316
+#, kde-format
+msgid "Pause: Pause execution"
+msgstr "Паузирај: Паузирај извршавање"
+
+#: mainwindow.cpp:319
+#, kde-format
+msgid "&Abort"
+msgstr "&Обустави"
+
+#: mainwindow.cpp:322
+#, kde-format
+msgid "Stop executing program"
+msgstr "Заустави извршавање програма"
+
+#: mainwindow.cpp:323
+#, kde-format
+msgid "Abort: Stop executing program"
+msgstr "Обустави: Заустави извршавање програма"
+
+#. i18n("&Indent"), "format-indent-more", CTRL+Key_I, this, SLOT(slotIndent()), ac, "edit_indent");
+#. i18n("&Unindent"), "format-indent-less", CTRL+SHIFT+Key_I, this, SLOT(slotUnIndent()), ac, "edit_unindent");
+#. i18n("Cl&ean Indentation"), 0, 0, this, SLOT(slotCleanIndent()), ac, "edit_cleanIndent");
+#. i18n("Co&mment"), 0, CTRL+Key_D, this, SLOT(slotComment()), ac, "edit_comment");
+#. i18n("Unc&omment"), 0, CTRL+SHIFT+Key_D, this, SLOT(slotUnComment()), ac, "edit_uncomment");
+#. Tools menu actions
+#: mainwindow.cpp:333
+#, kde-format
+msgid "&Direction Chooser..."
+msgstr "Бирач &смјера..."
+
+#: mainwindow.cpp:335
+#, kde-format
+msgid "Shows the direction chooser dialog"
+msgstr "Прикажи дијалог бирача смјера"
+
+#: mainwindow.cpp:336
+#, kde-format
+msgid "Direction Chooser: Show the direction chooser dialog"
+msgstr "Бирач смјера: Прикажи дијалог бирача смјера"
+
+#: mainwindow.cpp:339
+#, kde-format
+msgid "&Color Picker..."
+msgstr "Бирач &боја..."
+
+#: mainwindow.cpp:341
+#, kde-format
+msgid "Shows the color picker dialog"
+msgstr "Прикажи дијалог бирача боја"
+
+#: mainwindow.cpp:342
+#, kde-format
+msgid "Color Picker: Show the color picker dialog"
+msgstr "Бирач боја: Прикажи дијалог бирача боја"
+
+#: mainwindow.cpp:346
+#, kde-format
+msgid "kturtle"
+msgstr "К‑корњача"
+
+#: mainwindow.cpp:354
+#, kde-format
+msgid "kturtle gray"
+msgstr "Сива К‑корњача"
+
+#: mainwindow.cpp:361
+#, kde-format
+msgid "turtle"
+msgstr "Корњача"
+
+#: mainwindow.cpp:368
+#, kde-format
+msgid "crab"
+msgstr "Рак"
+
+#: mainwindow.cpp:375
+#, kde-format
+msgid "ant"
+msgstr "Мрав"
+
+#. i18n("pen"), this);
+#. a->setIcon(QIcon(QStringLiteral(":sprites/pen.svg")));
+#. actionCollection()->addAction(QStringLiteral("penSVG"), a);
+#. connect(a, &QAction::triggered, [this]() {
+#. MainWindow::setSprite(QStringLiteral(":sprites/pen.svg"), 2.0);
+#. });
+#: mainwindow.cpp:389
+#, kde-format
+msgid "Choose Custom Icon…"
+msgstr "Изабери посебну иконицу…"
+
+#: mainwindow.cpp:391 mainwindow.cpp:392
+#, kde-format
+msgid "Choose an Icon for the turtle"
+msgstr "Изабери иконицу за корњачу"
+
+#: mainwindow.cpp:400
+#, kde-format
+msgid "Show &Editor"
+msgstr "Прикажи &уређивач"
+
+#: mainwindow.cpp:402
+#, kde-format
+msgid "Show or hide the Code Editor"
+msgstr "Прикажи или сакриј уређивач кода"
+
+#: mainwindow.cpp:403
+#, kde-format
+msgid "Show Code Editor: Show or hide the Code Editor"
+msgstr "Прикажи уређивач кода: Прикажи или сакриј уређивач кода"
+
+#: mainwindow.cpp:410
+#, kde-format
+msgid "Show &Inspector"
+msgstr "Прикажи &инспектор"
+
+#: mainwindow.cpp:412
+#, kde-format
+msgid "Show or hide the Inspector"
+msgstr "Прикажи или сакриј инспектор"
+
+#: mainwindow.cpp:413
+#, kde-format
+msgid "Show Inspector: Show or hide the Inspector"
+msgstr "Прикажи инспектор: Прикажи или сакриј инспектор"
+
+#: mainwindow.cpp:420
+#, kde-format
+msgid "Show E&rrors"
+msgstr "Прикажи &грешке"
+
+#: mainwindow.cpp:422
+#, kde-format
+msgid "Show or hide the Errors tab"
+msgstr "Прикажи или сакриј језичак „Грешке“"
+
+#: mainwindow.cpp:423
+#, kde-format
+msgid "Show Errors: Show or hide the Errors tab"
+msgstr "Прикажи грешке: Прикажи или сакриј језичак „Грешке“"
+
+#. i18n("Show &Console"), this);
+#. actionCollection()->addAction("show_console", a);
+#. a->setStatusTip(i18n("Show or hide the interactive Console tab"));
+#. a->setWhatsThis(i18n("Show Console: Show or hide the interactive Console tab"));
+#. a->setCheckable(true);
+#. a->setChecked(false);
+#. connect(a, SIGNAL(toggled(bool)), consoleDock, SLOT(setVisible(bool)));
+#. connect(consoleDock, SIGNAL(visibilityChanged(bool)), a, SLOT(setChecked(bool)));
+#: mainwindow.cpp:437
+#, kde-format
+msgid "Show &Line Numbers"
+msgstr "Прикажи бројеве ре&дова"
+
+#: mainwindow.cpp:439
+#, kde-format
+msgid "Turn the line numbers on/off in the editor"
+msgstr "Укључи/искључи бројеве редова у уређивачу"
+
+#: mainwindow.cpp:440
+#, kde-format
+msgid "Show Line Numbers: Turn the line numbers on/off in the editor"
+msgstr "Прикажи бројеве редова: Укључи/искључи бројеве редова у уређивачу"
+
+#: mainwindow.cpp:451
+#, kde-format
+msgid "Get help on the command under the cursor"
+msgstr "Прикажи помоћ за наредбу под курсором"
+
+#: mainwindow.cpp:452
+#, kde-format
+msgid "Context Help: Get help on the command under the cursor"
+msgstr "Контекстна помоћ: Прикажи помоћ за наредбу под курсором"
+
+#: mainwindow.cpp:457
+#, kde-format
+msgid "Help"
+msgstr "Помоћ"
+
+#: mainwindow.cpp:458
+#, kde-format
+msgid "Help: Open manual for KTurtle"
+msgstr "Помоћ: Отвори приручник за К‑корњачу"
+
+#: mainwindow.cpp:462
+#, kde-format
+msgid "Console"
+msgstr "Конзола"
+
+#: mainwindow.cpp:469
+#, kde-format
+msgid "Execute"
+msgstr "Изврши"
+
+#: mainwindow.cpp:471
+#, kde-format
+msgid "Execute: Executes the current line in the console"
+msgstr "Изврши: Извршава текући ред у конзоли"
+
+#: mainwindow.cpp:479
+#, kde-format
+msgid "Execute the program, or use the drop down menu to select the run speed"
+msgstr "Изврши програм, или у падајућем менију изабери брзину извршавања"
+
+#: mainwindow.cpp:480
+#, kde-format
+msgid ""
+"Run: Execute the program, or use the drop down menu to select the run speed"
+msgstr ""
+"Покрени: Изврши програм, или у падајућем менију изабери брзину извршавања"
+
+#: mainwindow.cpp:502
+#, kde-format
+msgid "Set the execution speed"
+msgstr "Постави брзину извршавања"
+
+#: mainwindow.cpp:505
+#, kde-format
+msgctxt "@option:radio"
+msgid "S&tep-by-Step"
+msgstr "&Корак по корак"
+
+#: mainwindow.cpp:508
+#, kde-format
+msgid "Run the program one step at a time"
+msgstr "Извршавај програм по један корак"
+
+#: mainwindow.cpp:509
+#, kde-format
+msgid "Step Speed: Run the program one step at a time"
+msgstr "Корак по корак: Извршавај програм по један корак"
+
+#: mainwindow.cpp:527
+#, kde-format
+msgid ""
+"Canvas: This is where the turtle moves and draws when the program is running"
+msgstr "Платно: Овдје се корњача креће и црта док се програм извршава"
+
+#: mainwindow.cpp:536
+#, kde-format
+msgid "E&rrors"
+msgstr "&Грешке"
+
+#: mainwindow.cpp:565
+#, kde-format
+msgid "&Editor"
+msgstr "&Уређивач"
+
+#: mainwindow.cpp:579
+#, kde-format
+msgid "Editor: Write your KTurtle commands here"
+msgstr "Уређивач: Овдје пишите своје наредбе за К‑корњачу"
+
+#: mainwindow.cpp:582
+#, kde-format
+msgid "&Inspector"
+msgstr "&Инспектор"
+
+#: mainwindow.cpp:592
+#, kde-format
+msgid ""
+"Inspector: See information about variables and functions when the program "
+"runs"
+msgstr ""
+"Инспектор: Погледајте податке о промјенљивама и функцијама док се програм "
+"извршава"
+
+#: mainwindow.cpp:683
+#, kde-format
+msgid "Switch to the %1 dictionary"
+msgstr "Пребаци на рјечник „%1“"
+
+#: mainwindow.cpp:762
+#, kde-format
+msgid " OVR "
+msgstr " ПРЕ "
+
+#: mainwindow.cpp:762
+#, kde-format
+msgid " INS "
+msgstr " УМЕ "
+
+#: mainwindow.cpp:770
+#, kde-format
+msgid "<nothing under cursor>"
+msgstr "<ништа под курсором>"
+
+#: mainwindow.cpp:771
+#, kde-format
+msgid "Help on: %1"
+msgstr "Помоћ за: %1"
+
+#: mainwindow.cpp:776
+#, kde-format
+msgid " Line: %1 Column: %2 "
+msgstr " Ред: %1 Колона: %2 "
+
+#: mainwindow.cpp:784
+#, kde-format
+msgid "\"%1\" <%2>"
+msgstr "„%1“ <%2>"
+
+#: mainwindow.cpp:788
+#, kde-format
+msgid "<variable>"
+msgstr "<промјенљива>"
+
+#: mainwindow.cpp:791
+#, kde-format
+msgid "<number>"
+msgstr "<број>"
+
+#: mainwindow.cpp:794
+#, kde-format
+msgid "<comment>"
+msgstr "<коментар>"
+
+#: mainwindow.cpp:797
+#, kde-format
+msgid "<string>"
+msgstr "<ниска>"
+
+#: mainwindow.cpp:808
+#, kde-format
+msgid "scope"
+msgstr "блок"
+
+#: mainwindow.cpp:811
+#, kde-format
+msgid "assignment"
+msgstr "додјела"
+
+#: mainwindow.cpp:814
+#, kde-format
+msgid "parenthesis"
+msgstr "заграда"
+
+#: mainwindow.cpp:817
+#, kde-format
+msgid "mathematical operator"
+msgstr "математички оператор"
+
+#: mainwindow.cpp:820
+#, kde-format
+msgid "expression"
+msgstr "израз"
+
+#: mainwindow.cpp:823
+#, kde-format
+msgid "boolean operator"
+msgstr "логички оператор"
+
+#: mainwindow.cpp:826
+#, kde-format
+msgid "learned command"
+msgstr "научена наредба"
+
+#: mainwindow.cpp:829
+#, kde-format
+msgid "argument separator"
+msgstr "раздвајач аргумената"
+
+#: mainwindow.cpp:833
+#, kde-format
+msgid "command"
+msgstr "наредба"
+
+#: mainwindow.cpp:836
+#, kde-format
+msgid "controller command"
+msgstr "управљачка наредба"
+
+#: mainwindow.cpp:860
+#, kde-format
+msgid "Could not change the language to %1."
+msgstr "Не могу да промијеним језик на %1."
+
+#: mainwindow.cpp:867
+#, kde-format
+msgid "English [built in]"
+msgstr "Енглески [уграђени]"
+
+#: mainwindow.cpp:868
+#, kde-format
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: mainwindow.cpp:1006
+#, kde-format
+msgid "untitled"
+msgstr "Неименовано"
+
+#: mainwindow.cpp:1048
+#, kde-format
+msgid "Save as Picture"
+msgstr "Уписивање у виду слике"
+
+#: mainwindow.cpp:1048
+#, kde-format
+msgid "PNG Images"
+msgstr "ПНГ слике"
+
+#: mainwindow.cpp:1065
+#, kde-format
+msgctxt "@title:window"
+msgid "Save as SVG"
+msgstr "Уписивање у виду СВГ‑а"
+
+#: mainwindow.cpp:1067
+#, kde-format
+msgid "Scalable Vector Graphics"
+msgstr "скалабилна векторска графика"
+
+#: mainwindow.cpp:1078
+#, kde-format
+msgctxt "@title:window"
+msgid "Save code as HTML"
+msgstr "Уписивање кода у виду ХТМЛ‑а"
+
+#: mainwindow.cpp:1080
+#, kde-format
+msgid "HTML documents"
+msgstr "ХТМЛ документи"
+
+#: mainwindow.cpp:1097
+#, kde-format
+msgid "Input"
+msgstr "Улаз"
+
+#: mainwindow.cpp:1106
+#, kde-format
+msgid "Message"
+msgstr "Порука"
+
+#: mainwindow.cpp:1113
+#, kde-format
+msgid "Choose Custom Icon"
+msgstr "Избор посебне иконице"
