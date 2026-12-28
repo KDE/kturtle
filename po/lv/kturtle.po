@@ -6,13 +6,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2009, 2013.
 # Maris Nartiss <maris.kde@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kturtle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2024-10-02 14:22+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +21,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.08.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -40,7 +41,7 @@ msgstr "treknraksts"
 #: canvas.cpp:302
 #, kde-format
 msgid "italic"
-msgstr "kursīvs"
+msgstr "slīpraksts"
 
 #: canvas.cpp:303
 #, kde-format
@@ -60,77 +61,72 @@ msgstr "izsvītrojums"
 #: color.cpp:42
 #, kde-format
 msgid "%1 is not a valid color."
-msgstr ""
+msgstr "„%1“ nav derīga krāsa."
 
 #: color.cpp:49
 #, kde-format
 msgid "white"
-msgstr ""
+msgstr "balts"
 
 #: color.cpp:51
 #, kde-format
 msgid "black"
-msgstr ""
+msgstr "melns"
 
 #: color.cpp:53
 #, kde-format
 msgid "grey"
-msgstr ""
+msgstr "pelēks"
 
 #: color.cpp:55
 #, kde-format
 msgid "gray"
-msgstr ""
+msgstr "pelēks"
 
 #: color.cpp:57
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "You are about to translate the 'Random' COMMAND ALIAS, there are some "
-#| "rules on how to translate it.Please see https://edu.kde.org/kturtle/"
-#| "translator.php to learn how to properly translate it."
-#| msgid "rnd"
+#, kde-format
 msgid "red"
-msgstr "md"
+msgstr "sarkans"
 
 #: color.cpp:59
 #, kde-format
 msgid "brown"
-msgstr ""
+msgstr "brūns"
 
 #: color.cpp:61
 #, kde-format
 msgid "orange"
-msgstr ""
+msgstr "oranžs"
 
 #: color.cpp:63
 #, kde-format
 msgid "yellow"
-msgstr ""
+msgstr "dzeltens"
 
 #: color.cpp:65
 #, kde-format
 msgid "gold"
-msgstr ""
+msgstr "zeltains"
 
 #: color.cpp:67
 #, kde-format
 msgid "green"
-msgstr ""
+msgstr "zaļš"
 
 #: color.cpp:69
 #, kde-format
 msgid "blue"
-msgstr ""
+msgstr "zils"
 
 #: color.cpp:71
 #, kde-format
 msgid "purple"
-msgstr ""
+msgstr "violets"
 
 #: color.cpp:73
 #, kde-format
 msgid "pink"
-msgstr ""
+msgstr "rozā"
 
 #: colorpicker.cpp:28
 #, kde-format
@@ -166,7 +162,7 @@ msgstr "&Ielīmēt redaktorā"
 #: console.cpp:32 console.cpp:59
 #, kde-format
 msgid "Write a command here and press enter..."
-msgstr "Ierakstiet komandu un nospiediet „Enter“..."
+msgstr "Ierakstiet komandu un nospiediet „Enter“…"
 
 #: console.cpp:33
 #, kde-format
@@ -174,7 +170,7 @@ msgid ""
 "Console: quickly run single commands -- write a command here and press enter."
 msgstr ""
 "Konsole: ērta vienas komandas izpilde — ierakstiet komandu un nospiediet "
-"„Enter“"
+"„Enter“."
 
 #: console.cpp:35
 #, kde-format
@@ -184,7 +180,7 @@ msgstr "Konsole:"
 #: console.cpp:78
 #, kde-format
 msgid "<p style='white-space:pre'><b>ERROR:</b> %1</p>"
-msgstr "<p style='white-space:pre'><b>KĻŪDA:</b>%1</p>"
+msgstr "<p style='white-space:pre'><b>KĻŪDA:</b> %1</p>"
 
 #: directiondialog.cpp:192
 #, kde-format
@@ -357,7 +353,7 @@ msgstr "tukšs"
 #: inspector.cpp:167
 #, kde-format
 msgid "boolean"
-msgstr "Būla funkcija"
+msgstr "Būla vērtība"
 
 #: inspector.cpp:170
 #, kde-format
@@ -444,7 +440,7 @@ msgstr "Izsaukta nedefinēta funkcija „%1“"
 #: interpreter/executer.cpp:576
 #, kde-format
 msgid "The function '%1' was called with %2, while it should be called with %3"
-msgstr "Funkcija „%1“ ir izsaukta ar „%2“, kaut gan vajadzētu būt „%3“"
+msgstr "Funkcija „%1“ ir izsaukta ar %2, kaut gan tai jābūt izsauktai ar %3"
 
 #: interpreter/executer.cpp:578 interpreter/executer.cpp:580
 #, kde-format
@@ -526,7 +522,7 @@ msgstr "Mēģinājāt atņemt no vienuma, kas nav skaitlis, „%1“"
 #: interpreter/executer.cpp:916
 #, kde-format
 msgid "You tried to subtract a non-number, '%1'"
-msgstr "Mēģinājāt atņemt no vienuma, kas nav skaitlis, „%1“"
+msgstr "Mēģinājāt atņemt vienumu, kas nav skaitlis, „%1“"
 
 #: interpreter/executer.cpp:923
 #, kde-format
@@ -599,21 +595,23 @@ msgid ""
 "Polygon needs between 2 and 4 parameters: corners, size, and optionally "
 "rotation and spoke ratio"
 msgstr ""
+"Daudzstūrim vajadzīgi 2 līdz 4 parametri: stūri, izmērs un pēc izvēles "
+"pagrieziens un staru attiecība"
 
 #: interpreter/executer.cpp:1086
 #, kde-format
 msgid "A polygon must have between 3 and 10 corners"
-msgstr ""
+msgstr "Daudzstūrim jābūt no 3 līdz 10 stūriem"
 
 #: interpreter/executer.cpp:1091
 #, kde-format
 msgid "Polygon side must not be negative"
-msgstr ""
+msgstr "Daudzstūra mala nedrīkst būt negatīva"
 
 #: interpreter/executer.cpp:1096
 #, kde-format
 msgid "Spoke ratio must be greater than 0 and at most 1"
-msgstr ""
+msgstr "Staru attiecībai jābūt lielākai par 0 un ne lielākai par 1"
 
 #: interpreter/executer.cpp:1107
 #, kde-format
@@ -621,22 +619,26 @@ msgid ""
 "Ellipse needs between 1 and 3 parameters: width, optionally height, and "
 "optionally rotation"
 msgstr ""
+"Elipsei vajadzīgi 1 līdz 3 parametri: platums, pēc izvēles augstums un pēc "
+"izvēles pagrieziens"
 
 #: interpreter/executer.cpp:1119
 #, kde-format
 msgid "Ellipse width and height must not be negative"
-msgstr ""
+msgstr "Elipses platums un augstums nedrīkst būt negatīvi"
 
 #: interpreter/executer.cpp:1130
 #, kde-format
 msgid ""
 "Rectangle needs 2 or 3 parameters: width, height, and optionally rotation"
 msgstr ""
+"Taisnstūrim vajadzīgi 2 vai 3 parametri: platums, augstums un pēc izvēles "
+"pagrieziens"
 
 #: interpreter/executer.cpp:1142
 #, kde-format
 msgid "Rectangle width and height must not be negative"
-msgstr ""
+msgstr "Taisnstūra platums un augstums nedrīkst būt negatīvi"
 
 #: interpreter/executer.cpp:1153
 #, kde-format
@@ -644,21 +646,23 @@ msgid ""
 "Triangle needs 3 or 4 parameters: sideA, sideB, sideC, and optionally "
 "rotation"
 msgstr ""
+"Trīsstūrim vajadzīgi 3 vai 4 parametri: malaA, malaB, malaC un pēc izvēles "
+"pagrieziens"
 
 #: interpreter/executer.cpp:1166
 #, kde-format
 msgid "Triangle side lengths must be positive numbers"
-msgstr ""
+msgstr "Trīsstūra malu garumiem jābūt pozitīviem skaitļiem"
 
 #: interpreter/executer.cpp:1171
 #, kde-format
 msgid "The given side lengths cannot form a triangle"
-msgstr ""
+msgstr "No norādītajiem malu garumiem nevar izveidot trīsstūri"
 
 #: interpreter/executer.cpp:1244 interpreter/executer.cpp:1272
 #, kde-format
 msgid "The command %1 takes either a string or %2 numbers"
-msgstr ""
+msgstr "Komanda „%1“ pieņem vai nu zīmju virkni, vai %2 skaitļus"
 
 #: interpreter/executer.cpp:1445
 #, kde-format
@@ -678,7 +682,7 @@ msgstr "Izteiksme „%1“ nav saprotama"
 #: interpreter/parser.cpp:105
 #, kde-format
 msgid "A comma was expected here..."
-msgstr "Šeit vajadzētu būt komatam..."
+msgstr "Šeit vajadzētu būt komatam…"
 
 #: interpreter/parser.cpp:108
 #, kde-format
@@ -744,7 +748,7 @@ msgctxt ""
 "to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
 "learn how to properly translate it."
 msgid "false"
-msgstr "aplams"
+msgstr "nepatiess"
 
 #: interpreter/translator.cpp:122
 #, kde-format
@@ -1005,7 +1009,7 @@ msgctxt ""
 "how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
 "learn how to properly translate it."
 msgid "polygon"
-msgstr ""
+msgstr "daudzstūris"
 
 #: interpreter/translator.cpp:378 interpreter/translator.cpp:418
 #, kde-format
@@ -1014,27 +1018,19 @@ msgctxt ""
 "how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
 "learn how to properly translate it."
 msgid "ellipse"
-msgstr ""
+msgstr "elipse"
 
 #: interpreter/translator.cpp:386 interpreter/translator.cpp:426
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "This is an EXAMPLE NAME in KTurtle.Please see https://edu.kde.org/kturtle/"
-#| "translator.php to learn know how to properly translate it."
-#| msgid "triangle"
+#, kde-format
 msgctxt ""
 "You are about to translate the 'Rectangle' COMMAND, there are some rules on "
 "how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
 "learn how to properly translate it."
 msgid "rectangle"
-msgstr "trīsstūris"
+msgstr "taisnstūris"
 
 #: interpreter/translator.cpp:394 interpreter/translator.cpp:434
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "This is an EXAMPLE NAME in KTurtle.Please see https://edu.kde.org/kturtle/"
-#| "translator.php to learn know how to properly translate it."
-#| msgid "triangle"
+#, kde-format
 msgctxt ""
 "You are about to translate the 'Triangle' COMMAND, there are some rules on "
 "how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
@@ -1510,7 +1506,7 @@ msgstr "Rī&ki"
 #: kturtleui.rc:55
 #, kde-format
 msgid "&Change Icon"
-msgstr ""
+msgstr "&Mainīt ikonu"
 
 #. i18n: ectx: Menu (settings)
 #: kturtleui.rc:65
@@ -1563,7 +1559,7 @@ msgstr ""
 #: main.cpp:38
 #, kde-format
 msgid "(c) 2003-2009 Cies Breijs"
-msgstr "(c) 2003—2009 Cies Breijs"
+msgstr "(c) 2003–2009 Cies Breijs"
 
 #: main.cpp:40
 #, kde-format
@@ -1611,7 +1607,7 @@ msgid ""
 "local file"
 msgstr ""
 "Uzsāk „KTurtle“ sesiju testa režīmā (bez lietotāja saskarnes), uzreiz "
-"izpilda norādītajā datnē esošo programmu."
+"izpilda norādītajā datnē esošo programmu"
 
 #: main.cpp:60
 #, kde-format
@@ -1669,7 +1665,7 @@ msgstr "Atvērt nesenu datni: atvērt nesen izmantotu datni"
 #: mainwindow.cpp:193
 #, kde-format
 msgid "Get more examples..."
-msgstr "Iegūt vairāk piemēru..."
+msgstr "Iegūt vairāk piemēru…"
 
 #: mainwindow.cpp:202
 #, kde-format
@@ -1694,7 +1690,7 @@ msgstr "Saglabāt kā: saglabāt programmu ar citu nosaukumu"
 #: mainwindow.cpp:211
 #, kde-format
 msgid "Export to &HTML..."
-msgstr "Eksportēt uz &HTML..."
+msgstr "Eksportēt uz &HTML…"
 
 #: mainwindow.cpp:212
 #, kde-format
@@ -1821,7 +1817,7 @@ msgstr "Turpināt meklēšanu kodā"
 #: mainwindow.cpp:273
 #, kde-format
 msgid "Find Next: Continue searching through the code in the editor"
-msgstr "Meklēt nākamo: turpināt meklēšanukodā"
+msgstr "Meklēt nākamo: turpināt meklēšanu kodā"
 
 #: mainwindow.cpp:276
 #, kde-format
@@ -1837,7 +1833,7 @@ msgstr "Meklēt iepriekšējo: turpināt meklēšanu kodā pretējā virzienā"
 #: mainwindow.cpp:286
 #, kde-format
 msgid "Export to &Image (PNG)..."
-msgstr "Eksportēt uz &attēlu (PNG)..."
+msgstr "Eksportēt uz &attēlu (PNG)…"
 
 #: mainwindow.cpp:287
 #, kde-format
@@ -1852,7 +1848,7 @@ msgstr "Eksportēt uz PNG: saglabāt pašreizējo audeklu kā PNG rastra attēlu
 #: mainwindow.cpp:292
 #, kde-format
 msgid "Export to &Drawing (SVG)..."
-msgstr "Eksportēt uz &zīmējumu (SVG)..."
+msgstr "Eksportēt uz &zīmējumu (SVG)…"
 
 #: mainwindow.cpp:293
 #, kde-format
@@ -1868,7 +1864,7 @@ msgstr ""
 #: mainwindow.cpp:297
 #, kde-format
 msgid "&Print Canvas..."
-msgstr "Drukāt au&deklu..."
+msgstr "Drukāt au&deklu…"
 
 #: mainwindow.cpp:299
 #, kde-format
@@ -1929,64 +1925,57 @@ msgstr "Pārtraukt: apturēt programmas izpildi"
 #: mainwindow.cpp:333
 #, kde-format
 msgid "&Direction Chooser..."
-msgstr "&Virziena izvēle..."
+msgstr "&Virziena izvēle…"
 
 #: mainwindow.cpp:335
 #, kde-format
 msgid "Shows the direction chooser dialog"
-msgstr "Parāda virziena izvēles lodziņu..."
+msgstr "Parāda virziena izvēles dialoglodziņu"
 
 #: mainwindow.cpp:336
 #, kde-format
 msgid "Direction Chooser: Show the direction chooser dialog"
-msgstr "Virziena izvēle: parāda virziena izvēles lodziņu"
+msgstr "Virziena izvēle: parāda virziena izvēles dialoglodziņu"
 
 #: mainwindow.cpp:339
 #, kde-format
 msgid "&Color Picker..."
-msgstr "&Krāsas izvēle..."
+msgstr "&Krāsas izvēle…"
 
 #: mainwindow.cpp:341
 #, kde-format
 msgid "Shows the color picker dialog"
-msgstr "Parāda krāsas izvēles lodziņu"
+msgstr "Parāda krāsas izvēles dialoglodziņu"
 
 #: mainwindow.cpp:342
 #, kde-format
 msgid "Color Picker: Show the color picker dialog"
-msgstr "Krāsas izvēle: parāda krāsas izvēles lodziņu"
+msgstr "Krāsas izvēle: parāda krāsas izvēles dialoglodziņu"
 
 #: mainwindow.cpp:346
-#, fuzzy, kde-format
-#| msgid "KTurtle"
+#, kde-format
 msgid "kturtle"
-msgstr "KTurtle"
+msgstr "kturtle"
 
 #: mainwindow.cpp:354
 #, kde-format
 msgid "kturtle gray"
-msgstr ""
+msgstr "kturtle pelēks"
 
 #: mainwindow.cpp:361
-#, fuzzy, kde-format
-#| msgid "KTurtle"
+#, kde-format
 msgid "turtle"
-msgstr "KTurtle"
+msgstr "bruņurupucis"
 
 #: mainwindow.cpp:368
 #, kde-format
 msgid "crab"
-msgstr ""
+msgstr "krabis"
 
 #: mainwindow.cpp:375
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "You are about to translate the 'And' COMMAND, there are some rules on how "
-#| "to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
-#| "learn how to properly translate it."
-#| msgid "and"
+#, kde-format
 msgid "ant"
-msgstr "un"
+msgstr "skudra"
 
 #. i18n("pen"), this);
 #. a->setIcon(QIcon(QStringLiteral(":sprites/pen.svg")));
@@ -1997,12 +1986,12 @@ msgstr "un"
 #: mainwindow.cpp:389
 #, kde-format
 msgid "Choose Custom Icon…"
-msgstr ""
+msgstr "Izvēlēties pielāgotu ikonu…"
 
 #: mainwindow.cpp:391 mainwindow.cpp:392
 #, kde-format
 msgid "Choose an Icon for the turtle"
-msgstr ""
+msgstr "Izvēlieties bruņurupuča ikonu"
 
 #: mainwindow.cpp:400
 #, kde-format
@@ -2125,7 +2114,7 @@ msgstr ""
 #: mainwindow.cpp:502
 #, kde-format
 msgid "Set the execution speed"
-msgstr ""
+msgstr "Iestatīt izpildes ātrumu"
 
 #: mainwindow.cpp:505
 #, kde-format
@@ -2283,7 +2272,7 @@ msgstr "komanda"
 #: mainwindow.cpp:836
 #, kde-format
 msgid "controller command"
-msgstr "kontroliera komanda"
+msgstr "kontrollera komanda"
 
 #: mainwindow.cpp:860
 #, kde-format
@@ -2303,7 +2292,7 @@ msgstr "%1 (%2)"
 #: mainwindow.cpp:1006
 #, kde-format
 msgid "untitled"
-msgstr "nenosaukts"
+msgstr "bez nosaukuma"
 
 #: mainwindow.cpp:1048
 #, kde-format
@@ -2350,10 +2339,9 @@ msgstr "Ziņojums"
 #: mainwindow.cpp:1113
 #, kde-format
 msgid "Choose Custom Icon"
-msgstr ""
+msgstr "Izvēlēties pielāgotu ikonu"
 
 #, fuzzy
-#~| msgid "Open"
 #~ msgid "pen"
 #~ msgstr "Atvērt"
 
