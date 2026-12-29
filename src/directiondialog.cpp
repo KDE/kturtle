@@ -38,7 +38,7 @@ DirectionCanvas::DirectionCanvas(QWidget *parent)
     setBackgroundRole(QPalette::Base);
     setAutoFillBackground(true);
     turtle.load(QStringLiteral(":sprites/turtle.svg"));
-    greyTurtle.load(QStringLiteral(":turtle_grey.svg"));
+    greyTurtle.load(QStringLiteral(":sprites/turtle_grey.svg"));
 
     deg = 0;
     previousDeg = 0;

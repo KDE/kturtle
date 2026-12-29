@@ -352,10 +352,10 @@ void MainWindow::setupActions()
 
     // sprite choices
     a = new QAction(i18n("kturtle gray"), this);
-    a->setIcon(QIcon(QStringLiteral(":turtle_grey.svg")));
+    a->setIcon(QIcon(QStringLiteral(":sprites/turtle_grey.svg")));
     actionCollection()->addAction(QStringLiteral("KturtleGraySVG"), a);
     connect(a, &QAction::triggered, [this]() {
-        MainWindow::setSprite(QStringLiteral(":turtle_grey.svg"));
+        MainWindow::setSprite(QStringLiteral(":sprites/turtle_grey.svg"));
     });
 
     a = new QAction(i18n("turtle"), this);
