@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2026-12-05 21:49+0300\n"
+"PO-Revision-Date: 2026-12-29 23:14+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -213,7 +213,7 @@ msgstr "Aç"
 #: editor.cpp:140 editor.cpp:251
 #, kde-format
 msgid "Turtle code files"
-msgstr "TuntleScript kod dosyaları"
+msgstr "TurtleScript kod dosyaları"
 
 #: editor.cpp:140 editor.cpp:251 mainwindow.cpp:1048 mainwindow.cpp:1067
 #: mainwindow.cpp:1080
@@ -259,7 +259,7 @@ msgstr "Kaydedilmemiş Dosya"
 #: editor.cpp:266 editor.cpp:268
 #, kde-format
 msgid "&Discard Changes"
-msgstr "&Değişiklikleri Sil"
+msgstr "&Değişiklikleri At"
 
 #: errordialog.cpp:26
 #, kde-format
@@ -329,7 +329,7 @@ msgstr "değer"
 #: inspector.cpp:92
 #, kde-format
 msgid "type"
-msgstr "tip"
+msgstr "tür"
 
 #: inspector.cpp:102
 #, kde-format
@@ -417,7 +417,7 @@ msgstr "%1 komutu parametre olarak yalnızca sayı kabul eder."
 #: interpreter/executer.cpp:461
 #, kde-format
 msgid "The %1 command only accepts numbers as its parameters."
-msgstr "%1 komutuna parametre olarak yalnızca sayıları kabul eder."
+msgstr "%1 komutu parametre olarak yalnızca sayıları kabul eder."
 
 #: interpreter/executer.cpp:466
 #, kde-format
@@ -427,7 +427,7 @@ msgstr "%1 komutu parametre olarak yalnızca “yanıt” kabul eder."
 #: interpreter/executer.cpp:468
 #, kde-format
 msgid "The %1 command only accepts answers as its parameters."
-msgstr "%1 komutu parametre olarak yalnızca cevapları kabul eder."
+msgstr "%1 komutu parametre olarak yalnızca yanıtları kabul eder."
 
 #: interpreter/executer.cpp:542
 #, kde-format
@@ -437,13 +437,12 @@ msgstr "%1 değişkenine bir değer atanmadan kullanıldı"
 #: interpreter/executer.cpp:562
 #, kde-format
 msgid "An unknown function named '%1' was called"
-msgstr "%1 adlı işlev çağırıldı"
+msgstr "%1 adlı işlev çağrıldı"
 
 #: interpreter/executer.cpp:576
 #, kde-format
 msgid "The function '%1' was called with %2, while it should be called with %3"
-msgstr ""
-"%1 işlevi, %3 ile birlikte çağrılmalı; ancak %2 işlevi ile birlikte çağrıldı"
+msgstr "%1 işlevi, %2 ile çağrıldı; ancak %3 ile çağrılmalıydı"
 
 #: interpreter/executer.cpp:578 interpreter/executer.cpp:580
 #, kde-format
@@ -472,7 +471,7 @@ msgstr "“Or” iki değişkenle çalışır"
 #: interpreter/executer.cpp:831
 #, kde-format
 msgid "I need something to do a not on"
-msgstr "Yapılmayacak bir şeye gereksinimim var"
+msgstr "“not” işlemi için bir değişkene gereksinimim var"
 
 #: interpreter/executer.cpp:840
 #, kde-format
@@ -517,12 +516,12 @@ msgstr "Çıkarma işlemi için iki sayıya gereksiniminiz var"
 #: interpreter/executer.cpp:914
 #, kde-format
 msgid "You tried to subtract from a non-number, '%1'"
-msgstr "Sayı olamayan bir ifadeden çıkarma yapmayı denediniz, “%1”"
+msgstr "Sayı olmayan bir ifadeden çıkarma yapmayı denediniz, “%1”"
 
 #: interpreter/executer.cpp:916
 #, kde-format
 msgid "You tried to subtract a non-number, '%1'"
-msgstr "Sayı olamayan bir ifadeyi çıkarmayı denediniz, “%1”"
+msgstr "Sayı olmayan bir ifadeyi çıkarmayı denediniz, “%1”"
 
 #: interpreter/executer.cpp:923
 #, kde-format
@@ -589,7 +588,7 @@ msgstr ""
 #: interpreter/executer.cpp:1004
 #, kde-format
 msgid "The function '%1' is already defined."
-msgstr "“%1” işlevi zaten tanmlanmış."
+msgstr "“%1” işlevi zaten tanımlanmış."
 
 #: interpreter/executer.cpp:1073
 #, kde-format
@@ -664,7 +663,7 @@ msgstr "Verilen kenar uzunlukları bir üçgen oluşturamıyor"
 #: interpreter/executer.cpp:1244 interpreter/executer.cpp:1272
 #, kde-format
 msgid "The command %1 takes either a string or %2 numbers"
-msgstr "%1 komutu ya bir dizge veya %2 sayısı alır"
+msgstr "%1 komutu ya bir dizge ya da %2 sayı alır"
 
 #: interpreter/executer.cpp:1445
 #, kde-format
@@ -1229,7 +1228,7 @@ msgctxt ""
 "rules on how to translate it.Please see https://edu.kde.org/kturtle/"
 "translator.php to learn how to properly translate it."
 msgid "cs"
-msgstr "kos"
+msgstr "tuvboy"
 
 #: interpreter/translator.cpp:602
 #, kde-format
@@ -1247,7 +1246,7 @@ msgctxt ""
 "rules on how to translate it.Please see https://edu.kde.org/kturtle/"
 "translator.php to learn how to properly translate it."
 msgid "ss"
-msgstr "pg"
+msgstr "pgö"
 
 #: interpreter/translator.cpp:618
 #, kde-format
@@ -1265,7 +1264,7 @@ msgctxt ""
 "rules on how to translate it.Please see https://edu.kde.org/kturtle/"
 "translator.php to learn how to properly translate it."
 msgid "sh"
-msgstr "pg"
+msgstr "pgi"
 
 #: interpreter/translator.cpp:634
 #, kde-format
@@ -1283,7 +1282,7 @@ msgctxt ""
 "how to translate it.Please see https://edu.kde.org/kturtle/translator.php to "
 "learn how to properly translate it."
 msgid "fontsize"
-msgstr "yazı tipiboyutu"
+msgstr "yazıtipiboyutu"
 
 #: interpreter/translator.cpp:650
 #, kde-format
@@ -1301,7 +1300,7 @@ msgctxt ""
 "on how to translate it.Please see https://edu.kde.org/kturtle/translator.php "
 "to learn how to properly translate it."
 msgid "rnd"
-msgstr "yuv"
+msgstr "rast"
 
 #: interpreter/translator.cpp:666
 #, kde-format
@@ -1436,7 +1435,7 @@ msgctxt ""
 "translate it.Please see https://edu.kde.org/kturtle/translator.php to learn "
 "how to properly translate it."
 msgid "mod"
-msgstr "kip"
+msgstr "mod"
 
 #: interpreter/translator.cpp:794
 #, kde-format
@@ -1609,7 +1608,7 @@ msgid ""
 "Starts KTurtle in testing mode (without a GUI), directly runs the specified "
 "local file"
 msgstr ""
-"K Tosbağa’yı deneme kipinde başlatır (arayüz olmadan), belirtilen yerel "
+"K Tosbağa’yı sınama kipinde başlatır (arayüz olmadan), belirtilen yerel "
 "dosyayı doğrudan çalıştırır"
 
 #: main.cpp:60
@@ -1619,7 +1618,7 @@ msgid ""
 "\" (only works in testing mode)"
 msgstr ""
 "Bir dil koduyla yerelleştirilmiş dili belirtir, varsayılan kod “en_US” "
-"olarak ayarlanmıştır (yalnızca deneme kipinde çalışır)"
+"olarak ayarlanmıştır (yalnızca sınama kipinde çalışır)"
 
 #: main.cpp:65
 #, kde-format
@@ -1627,7 +1626,7 @@ msgid ""
 "Translates turtle code to embeddable C++ example strings (for developers "
 "only)"
 msgstr ""
-"K Tosbağa kodunu gömülü C++ örnek dizgelerine dönüştürür (yalnızca "
+"TurtleScript kodunu gömülebilir C++ örnek dizgelerine dönüştürür (yalnızca "
 "geliştiriciler için)"
 
 #: mainwindow.cpp:66
@@ -1659,7 +1658,7 @@ msgstr "Dosya aç: Var olan bir dosyayı aç"
 #: mainwindow.cpp:190
 #, kde-format
 msgid "Open a recently used file"
-msgstr "Güncel kullanılan bir dosya aç"
+msgstr "Son kullanılan bir dosyayı aç"
 
 #: mainwindow.cpp:191
 #, kde-format
@@ -1679,7 +1678,7 @@ msgstr "Geçerli dosyayı diske kaydet"
 #: mainwindow.cpp:203
 #, kde-format
 msgid "Save File: Save the current file to disk"
-msgstr "Dosyayı kaydet: Kullanılan dosyayı diske kaydet"
+msgstr "Dosyayı kaydet: Geçerli dosyayı diske kaydet"
 
 #: mainwindow.cpp:207
 #, kde-format
@@ -1689,7 +1688,7 @@ msgstr "Geçerli dosyayı farklı bir adla kaydet"
 #: mainwindow.cpp:208
 #, kde-format
 msgid "Save File As: Save the current file under a different name"
-msgstr "Dosyayı farklı kaydet: Kullanılan dosyayı farklı bir adla kaydet"
+msgstr "Dosyayı farklı kaydet: Geçerli dosyayı farklı bir adla kaydet"
 
 #: mainwindow.cpp:211
 #, kde-format
@@ -1770,12 +1769,12 @@ msgstr "Kopyala: Seçili metni panoya kopyala"
 #: mainwindow.cpp:250
 #, kde-format
 msgid "Paste the clipboard's content into the current selection"
-msgstr "Pano içeriğini mevcut seçime yapıştırır"
+msgstr "Pano içeriğini geçerli seçime yapıştırır"
 
 #: mainwindow.cpp:251
 #, kde-format
 msgid "Paste: Paste the clipboard's content into the current selection"
-msgstr "Yapıştır: Pano içeriğini mevcut seçime yapıştırır"
+msgstr "Yapıştır: Pano içeriğini geçerli seçime yapıştırır"
 
 #: mainwindow.cpp:254
 #, kde-format
@@ -1884,12 +1883,12 @@ msgstr "Yazdır: Tuvali yazdır"
 #: mainwindow.cpp:307
 #, kde-format
 msgid "Execute the program"
-msgstr "Uygulamayı çalıştır"
+msgstr "Programı çalıştır"
 
 #: mainwindow.cpp:308
 #, kde-format
 msgid "Run: Execute the program"
-msgstr "Çalıştır: Uygulamayı çalıştır"
+msgstr "Çalıştır: Programı çalıştır"
 
 #: mainwindow.cpp:311
 #, kde-format
@@ -1914,12 +1913,12 @@ msgstr "&İptal"
 #: mainwindow.cpp:322
 #, kde-format
 msgid "Stop executing program"
-msgstr "Uygulamanın çalışmasını durdur"
+msgstr "Programın çalışmasını durdur"
 
 #: mainwindow.cpp:323
 #, kde-format
 msgid "Abort: Stop executing program"
-msgstr "İptal: Uygulamayı çalıştırmayı durdur"
+msgstr "İptal: Programın çalışmasını durdur"
 
 #. i18n("&Indent"), "format-indent-more", CTRL+Key_I, this, SLOT(slotIndent()), ac, "edit_indent");
 #. i18n("&Unindent"), "format-indent-less", CTRL+SHIFT+Key_I, this, SLOT(slotUnIndent()), ac, "edit_unindent");
@@ -1935,12 +1934,12 @@ msgstr "&Yön Seçicisi…"
 #: mainwindow.cpp:335
 #, kde-format
 msgid "Shows the direction chooser dialog"
-msgstr "Yön seçim penceresini gösterir"
+msgstr "Yön seçim iletişim kutusunu gösterir"
 
 #: mainwindow.cpp:336
 #, kde-format
 msgid "Direction Chooser: Show the direction chooser dialog"
-msgstr "Yön seçicisi: Yön seçim penceresini göster"
+msgstr "Yön seçicisi: Yön seçim iletişim kutusunu göster"
 
 #: mainwindow.cpp:339
 #, kde-format
@@ -1950,12 +1949,12 @@ msgstr "&Renk Seçicisi…"
 #: mainwindow.cpp:341
 #, kde-format
 msgid "Shows the color picker dialog"
-msgstr "Renk seçim penceresini gösterir"
+msgstr "Renk seçim iletişim kutusunu gösterir"
 
 #: mainwindow.cpp:342
 #, kde-format
 msgid "Color Picker: Show the color picker dialog"
-msgstr "Renk seçicisi: Renk seçim penceresini göster"
+msgstr "Renk seçicisi: Renk seçim iletişim kutusunu göster"
 
 #: mainwindow.cpp:346
 #, kde-format
@@ -2074,7 +2073,7 @@ msgstr "İmlecin altındaki komut hakkında yardım al"
 #: mainwindow.cpp:452
 #, kde-format
 msgid "Context Help: Get help on the command under the cursor"
-msgstr "İçerik yardımı: İmlecin altındaki komut hakkında yardım al"
+msgstr "Bağlam yardımı: İmlecin altındaki komut hakkında yardım al"
 
 #: mainwindow.cpp:457
 #, kde-format
@@ -2099,7 +2098,7 @@ msgstr "Çalıştır"
 #: mainwindow.cpp:471
 #, kde-format
 msgid "Execute: Executes the current line in the console"
-msgstr "Çalıştır: Geçerli satırı konsolda çalıştırır"
+msgstr "Çalıştır: Konsoldaki geçerli satırı çalıştırır"
 
 #: mainwindow.cpp:479
 #, kde-format
@@ -2140,8 +2139,8 @@ msgstr "Adım hızı: Programı her seferinde bir adım çalıştır"
 msgid ""
 "Canvas: This is where the turtle moves and draws when the program is running"
 msgstr ""
-"Tuval: Burası program çalışırken kaplumbağanın hareket ettiği ve çizim "
-"yaptığı yerdir"
+"Tuval: Burası program çalışırken tosbağanın hareket ettiği ve çizim yaptığı "
+"yerdir"
 
 #: mainwindow.cpp:536
 #, kde-format
@@ -2255,7 +2254,7 @@ msgstr "ifade"
 #: mainwindow.cpp:823
 #, kde-format
 msgid "boolean operator"
-msgstr "mantıksal işlem operatörü"
+msgstr "mantıksal işleç"
 
 #: mainwindow.cpp:826
 #, kde-format
@@ -2265,7 +2264,7 @@ msgstr "öğrenilmiş komut"
 #: mainwindow.cpp:829
 #, kde-format
 msgid "argument separator"
-msgstr "değişken ayırıcı"
+msgstr "argüman ayırıcısı"
 
 #: mainwindow.cpp:833
 #, kde-format
@@ -2275,7 +2274,7 @@ msgstr "komut"
 #: mainwindow.cpp:836
 #, kde-format
 msgid "controller command"
-msgstr "denetleyici komutu"
+msgstr "denetim komutu"
 
 #: mainwindow.cpp:860
 #, kde-format
@@ -2285,7 +2284,7 @@ msgstr "Dil, %1 olarak değiştirilemedi."
 #: mainwindow.cpp:867
 #, kde-format
 msgid "English [built in]"
-msgstr "İngilizce [dahili]"
+msgstr "İngilizce [yerleşik]"
 
 #: mainwindow.cpp:868
 #, kde-format
@@ -2300,7 +2299,7 @@ msgstr "adsız"
 #: mainwindow.cpp:1048
 #, kde-format
 msgid "Save as Picture"
-msgstr "Resim Olarak Kaydet"
+msgstr "Görsel Olarak Kaydet"
 
 #: mainwindow.cpp:1048
 #, kde-format
@@ -2311,18 +2310,18 @@ msgstr "PNG görselleri"
 #, kde-format
 msgctxt "@title:window"
 msgid "Save as SVG"
-msgstr "SVG olarak Kaydet"
+msgstr "SVG Olarak Kaydet"
 
 #: mainwindow.cpp:1067
 #, kde-format
 msgid "Scalable Vector Graphics"
-msgstr "Ölçeklendirilebilir Vektörel Grafikler"
+msgstr "Ölçeklenebilir Vektör Grafikleri"
 
 #: mainwindow.cpp:1078
 #, kde-format
 msgctxt "@title:window"
 msgid "Save code as HTML"
-msgstr "Kodu HTML olarak Kaydet"
+msgstr "Kodu HTML Olarak Kaydet"
 
 #: mainwindow.cpp:1080
 #, kde-format
